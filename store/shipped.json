@@ -22123,9 +22123,9 @@
  },
  "https://trigger.dev/": {
   "first": "2026-10-12",
-  "last": "2026-10-12",
-  "sources": 1,
-  "prev": null
+  "last": "2026-11-28",
+  "sources": 2,
+  "prev": 1
  },
  "https://sergiodxa.com/articles/the-remix-way": {
   "first": "2026-10-12",
@@ -30325,9 +30325,9 @@
  },
  "https://jespino.github.io/gopgext": {
   "first": "2026-11-24",
-  "last": "2026-11-24",
-  "sources": 1,
-  "prev": null
+  "last": "2026-11-28",
+  "sources": 2,
+  "prev": 1
  },
  "https://zerodha.tech/blog/high-performance-distributed-blob-storage": {
   "first": "2026-11-24",
@@ -30991,9 +30991,9 @@
  },
  "https://github.com/docker-library/official-images/pull/22805": {
   "first": "2026-11-25",
-  "last": "2026-11-25",
-  "sources": 1,
-  "prev": null
+  "last": "2026-11-28",
+  "sources": 2,
+  "prev": 1
  },
  "https://dev.to/abudantsov/moving-postgres-in-docker-to-19-the-parts-that-break-9cb": {
   "first": "2026-11-25",
@@ -31099,9 +31099,9 @@
  },
  "https://buttons.joshwcomeau.com/": {
   "first": "2026-11-25",
-  "last": "2026-11-25",
-  "sources": 2,
-  "prev": null
+  "last": "2026-11-28",
+  "sources": 3,
+  "prev": 2
  },
  "https://gpu-demo-gallery.pages.dev/": {
   "first": "2026-11-25",
@@ -31500,10 +31500,10 @@
   "prev": null
  },
  "https://github.com/jespino/gopgext": {
-  "first": "2026-11-26",
-  "last": "2026-11-26",
-  "sources": 1,
-  "prev": null
+  "first": "2026-11-24",
+  "last": "2026-11-28",
+  "sources": 2,
+  "prev": 1
  },
  "https://github.com/pgjdbc/pgjdbc/releases/tag/REL42.7.15": {
   "first": "2026-11-26",
@@ -31567,9 +31567,9 @@
  },
  "https://fzakaria.com/2026/11/25/browser-tabs-as-a-container-runtime": {
   "first": "2026-11-26",
-  "last": "2026-11-26",
-  "sources": 1,
-  "prev": null
+  "last": "2026-11-28",
+  "sources": 2,
+  "prev": 1
  },
  "https://developer-api.foxit.com/developer-blogs/api-guides-tutorials/best-html-to-pdf-apis": {
   "first": "2026-11-26",
@@ -31939,9 +31939,9 @@
  },
  "https://survey.devographics.com/en-US/survey/state-of-js/2026": {
   "first": "2026-11-27",
-  "last": "2026-11-27",
-  "sources": 1,
-  "prev": null
+  "last": "2026-11-28",
+  "sources": 2,
+  "prev": 1
  },
  "https://opensourcemalware.com/blog/react2steal-github-actions": {
   "first": "2026-11-27",
@@ -31975,15 +31975,15 @@
  },
  "https://zachleat.com/web/npm-audit-report": {
   "first": "2026-11-27",
-  "last": "2026-11-27",
-  "sources": 1,
-  "prev": null
+  "last": "2026-11-28",
+  "sources": 2,
+  "prev": 1
  },
  "https://ppr.zachleat.dev/": {
   "first": "2026-11-27",
-  "last": "2026-11-27",
-  "sources": 1,
-  "prev": null
+  "last": "2026-11-28",
+  "sources": 2,
+  "prev": 1
  },
  "https://github.com/nodejs/node/pull/67654": {
   "first": "2026-11-27",
@@ -32065,9 +32065,9 @@
  },
  "https://alexedwards.net/blog/an-overview-of-go-tooling-v2": {
   "first": "2026-11-27",
-  "last": "2026-11-27",
-  "sources": 1,
-  "prev": null
+  "last": "2026-11-28",
+  "sources": 2,
+  "prev": 1
  },
  "https://blog.rubygems.org/2026/11/23/content-addressable-gems.html": {
   "first": "2026-11-27",
@@ -32096,6 +32096,300 @@
  "https://github.com/rack/rack/security/advisories/GHSA-58mf-c3jj-277p": {
   "first": "2026-11-27",
   "last": "2026-11-27",
+  "sources": 1,
+  "prev": null
+ },
+ "https://xinyadu.github.io/blog/claude-code-sabotage.html": {
+  "first": "2026-11-28",
+  "last": "2026-11-28",
+  "sources": 1,
+  "prev": null
+ },
+ "https://drmahfouz.substack.com/p/woman-evicted-after-landlords-ai": {
+  "first": "2026-11-28",
+  "last": "2026-11-28",
+  "sources": 1,
+  "prev": null
+ },
+ "https://thesoapbox.email/archive/3": {
+  "first": "2026-11-28",
+  "last": "2026-11-28",
+  "sources": 1,
+  "prev": null
+ },
+ "https://infoq.com/news/2026/11/google-long-context-training": {
+  "first": "2026-11-28",
+  "last": "2026-11-28",
+  "sources": 1,
+  "prev": null
+ },
+ "https://infoq.com/news/2026/11/anthropic-claude-ship": {
+  "first": "2026-11-28",
+  "last": "2026-11-28",
+  "sources": 1,
+  "prev": null
+ },
+ "https://infoq.com/news/2026/11/azure-ai-gateway-ga": {
+  "first": "2026-11-28",
+  "last": "2026-11-28",
+  "sources": 1,
+  "prev": null
+ },
+ "https://infoq.com/news/2026/11/aws-centralized-workforce-access": {
+  "first": "2026-11-28",
+  "last": "2026-11-28",
+  "sources": 1,
+  "prev": null
+ },
+ "https://aws.amazon.com/about-aws/whats-new/2026/11/influxdb-heterogeneous-cluster": {
+  "first": "2026-11-28",
+  "last": "2026-11-28",
+  "sources": 1,
+  "prev": null
+ },
+ "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-cloudwatch-opentelemetry-enrichment": {
+  "first": "2026-11-28",
+  "last": "2026-11-28",
+  "sources": 1,
+  "prev": null
+ },
+ "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-neptune-graph-sessions-generally-available": {
+  "first": "2026-11-28",
+  "last": "2026-11-28",
+  "sources": 1,
+  "prev": null
+ },
+ "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-opensearch-service-publish-s3-tables": {
+  "first": "2026-11-28",
+  "last": "2026-11-28",
+  "sources": 1,
+  "prev": null
+ },
+ "https://aws.amazon.com/about-aws/whats-new/2026/11/device-farm-virtual-devices": {
+  "first": "2026-11-28",
+  "last": "2026-11-28",
+  "sources": 1,
+  "prev": null
+ },
+ "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-opensearch-service-distributed-joins": {
+  "first": "2026-11-28",
+  "last": "2026-11-28",
+  "sources": 1,
+  "prev": null
+ },
+ "https://github.com/CrunchyData/pg_parquet": {
+  "first": "2026-11-28",
+  "last": "2026-11-28",
+  "sources": 1,
+  "prev": null
+ },
+ "https://unkernel.dev/": {
+  "first": "2026-11-28",
+  "last": "2026-11-28",
+  "sources": 1,
+  "prev": null
+ },
+ "https://blog.master.dev/creating-diagrams-and-graphs-using-modern-css": {
+  "first": "2026-11-28",
+  "last": "2026-11-28",
+  "sources": 1,
+  "prev": null
+ },
+ "https://alloyhtml.com/": {
+  "first": "2026-11-28",
+  "last": "2026-11-28",
+  "sources": 1,
+  "prev": null
+ },
+ "https://github.com/ngxson/wllama": {
+  "first": "2026-11-28",
+  "last": "2026-11-28",
+  "sources": 1,
+  "prev": null
+ },
+ "https://huggingface.co/spaces/ngxson/wllama": {
+  "first": "2026-11-28",
+  "last": "2026-11-28",
+  "sources": 1,
+  "prev": null
+ },
+ "https://github.com/github/relative-time-element": {
+  "first": "2026-11-28",
+  "last": "2026-11-28",
+  "sources": 1,
+  "prev": null
+ },
+ "https://alexedwards.net/blog/an-overview-of-go-tooling": {
+  "first": "2026-11-28",
+  "last": "2026-11-28",
+  "sources": 1,
+  "prev": null
+ },
+ "https://master.dev/courses/backend-system-design": {
+  "first": "2026-11-28",
+  "last": "2026-11-28",
+  "sources": 1,
+  "prev": null
+ },
+ "https://traefik.io/blog/yaegi-v2-traefik-plugins-that-behave-like-compiled-go": {
+  "first": "2026-11-28",
+  "last": "2026-11-28",
+  "sources": 1,
+  "prev": null
+ },
+ "https://github.com/traefik/yaegi/tree/v2.0.0": {
+  "first": "2026-11-28",
+  "last": "2026-11-28",
+  "sources": 1,
+  "prev": null
+ },
+ "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-lambda-nodejs-26": {
+  "first": "2026-11-28",
+  "last": "2026-11-28",
+  "sources": 1,
+  "prev": null
+ },
+ "https://corgea.com/research/cve-2026-133120-133250-133212-124289-fastify-express-middie-reply-from-november-2026": {
+  "first": "2026-11-28",
+  "last": "2026-11-28",
+  "sources": 1,
+  "prev": null
+ },
+ "https://github.com/nodejs/node/pull/67779": {
+  "first": "2026-11-28",
+  "last": "2026-11-28",
+  "sources": 1,
+  "prev": null
+ },
+ "https://github.com/ada-url/ada/releases/tag/v4.1.0": {
+  "first": "2026-11-28",
+  "last": "2026-11-28",
+  "sources": 1,
+  "prev": null
+ },
+ "https://forums.atariage.com/topic/394894-atari-homebrew-awards-cancelled": {
+  "first": "2026-11-28",
+  "last": "2026-11-28",
+  "sources": 2,
+  "prev": null
+ },
+ "https://github.com/p-e-w/heretic/issues/601": {
+  "first": "2026-11-28",
+  "last": "2026-11-28",
+  "sources": 1,
+  "prev": null
+ },
+ "https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks": {
+  "first": "2026-11-28",
+  "last": "2026-11-28",
+  "sources": 1,
+  "prev": null
+ },
+ "https://www-cs-faculty.stanford.edu/~knuth/moratorium.html": {
+  "first": "2026-11-28",
+  "last": "2026-11-28",
+  "sources": 1,
+  "prev": null
+ },
+ "https://neuralnetworksanddeeplearning.com/": {
+  "first": "2026-11-28",
+  "last": "2026-11-28",
+  "sources": 1,
+  "prev": null
+ },
+ "https://engineering.atspotify.com/2026/11/september-29-outage-incident-report-what-we-learnt": {
+  "first": "2026-11-28",
+  "last": "2026-11-28",
+  "sources": 1,
+  "prev": null
+ },
+ "https://jackkelly.name/blog/archives/2026/11/26/classic_shift_ciphers_with_lens_and_finite-typelits/index.html": {
+  "first": "2026-11-28",
+  "last": "2026-11-28",
+  "sources": 1,
+  "prev": null
+ },
+ "https://romshark.github.io/ux-immediate-intent": {
+  "first": "2026-11-28",
+  "last": "2026-11-28",
+  "sources": 1,
+  "prev": null
+ },
+ "https://jwheel.org/blog/2020/04/open-source-minecraft-bukkit-gpl": {
+  "first": "2026-11-28",
+  "last": "2026-11-28",
+  "sources": 1,
+  "prev": null
+ },
+ "https://untested.sonnet.io/notes/let-me-give-you-worms": {
+  "first": "2026-11-28",
+  "last": "2026-11-28",
+  "sources": 1,
+  "prev": null
+ },
+ "https://react.dev/blog/2026/02/24/the-react-foundation": {
+  "first": "2026-11-28",
+  "last": "2026-11-28",
+  "sources": 1,
+  "prev": null
+ },
+ "https://zpao.com/posts/14-years-at-meta": {
+  "first": "2026-11-28",
+  "last": "2026-11-28",
+  "sources": 1,
+  "prev": null
+ },
+ "https://github.com/TanStack/query/discussions/12669": {
+  "first": "2026-11-28",
+  "last": "2026-11-28",
+  "sources": 1,
+  "prev": null
+ },
+ "https://github.com/rails/rails/pull/59961": {
+  "first": "2026-11-28",
+  "last": "2026-11-28",
+  "sources": 1,
+  "prev": null
+ },
+ "https://x.com/rails/status/2123000218241118467": {
+  "first": "2026-11-28",
+  "last": "2026-11-28",
+  "sources": 1,
+  "prev": null
+ },
+ "https://edgeguides.rubyonrails.org/security.html": {
+  "first": "2026-11-28",
+  "last": "2026-11-28",
+  "sources": 1,
+  "prev": null
+ },
+ "https://type.jp/et/feature/32219": {
+  "first": "2026-11-28",
+  "last": "2026-11-28",
+  "sources": 1,
+  "prev": null
+ },
+ "https://t27duck.com/posts/33-using-the-official-ruby-image-for-rails-dev-containers": {
+  "first": "2026-11-28",
+  "last": "2026-11-28",
+  "sources": 1,
+  "prev": null
+ },
+ "https://randomerrata.com/articles/2026/uuidv7": {
+  "first": "2026-11-28",
+  "last": "2026-11-28",
+  "sources": 1,
+  "prev": null
+ },
+ "https://blog.rust-lang.org/2026/11/27/Rust-1.100.1": {
+  "first": "2026-11-28",
+  "last": "2026-11-28",
+  "sources": 1,
+  "prev": null
+ },
+ "https://sunshowers.io/posts/on-poisoning": {
+  "first": "2026-11-28",
+  "last": "2026-11-28",
   "sources": 1,
   "prev": null
  }
