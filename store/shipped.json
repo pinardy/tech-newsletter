@@ -32287,9 +32287,9 @@
  },
  "https://www-cs-faculty.stanford.edu/~knuth/moratorium.html": {
   "first": "2026-11-28",
-  "last": "2026-11-28",
-  "sources": 1,
-  "prev": null
+  "last": "2026-11-29",
+  "sources": 2,
+  "prev": 1
  },
  "https://neuralnetworksanddeeplearning.com/": {
   "first": "2026-11-28",
@@ -32390,6 +32390,312 @@
  "https://sunshowers.io/posts/on-poisoning": {
   "first": "2026-11-28",
   "last": "2026-11-28",
+  "sources": 1,
+  "prev": null
+ },
+ "https://aws.amazon.com/about-aws/whats-new/2026/11/waf-ai-endpoint-discovery-protection": {
+  "first": "2026-11-29",
+  "last": "2026-11-29",
+  "sources": 1,
+  "prev": null
+ },
+ "https://aws.amazon.com/about-aws/whats-new/2026/11/cloudfront-european-sovereign-cloud": {
+  "first": "2026-11-29",
+  "last": "2026-11-29",
+  "sources": 1,
+  "prev": null
+ },
+ "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-connect-customer-test-ai-model-version-upgrades-automated-evaluations": {
+  "first": "2026-11-29",
+  "last": "2026-11-29",
+  "sources": 1,
+  "prev": null
+ },
+ "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-connect-customer-expands-automated-performance-evaluations-new-languages": {
+  "first": "2026-11-29",
+  "last": "2026-11-29",
+  "sources": 1,
+  "prev": null
+ },
+ "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-connect-force-logout": {
+  "first": "2026-11-29",
+  "last": "2026-11-29",
+  "sources": 1,
+  "prev": null
+ },
+ "https://aws.amazon.com/about-aws/whats-new/2026/11/partner-analytics-agent-s3": {
+  "first": "2026-11-29",
+  "last": "2026-11-29",
+  "sources": 1,
+  "prev": null
+ },
+ "https://infoq.com/news/2026/11/pinecone-postgresql-vector": {
+  "first": "2026-11-29",
+  "last": "2026-11-29",
+  "sources": 1,
+  "prev": null
+ },
+ "https://linkedin.com/blog/engineering/infrastructure/the-database-pin-zero-downtime-database-migrations-with-strong-read-after-write-consistency": {
+  "first": "2026-11-29",
+  "last": "2026-11-29",
+  "sources": 1,
+  "prev": null
+ },
+ "https://bram.us/2026/11/19/codepen-commander-cli-tool-cdpn": {
+  "first": "2026-11-29",
+  "last": "2026-11-29",
+  "sources": 1,
+  "prev": null
+ },
+ "https://github.com/wieandteduard/port-menu": {
+  "first": "2026-11-29",
+  "last": "2026-11-29",
+  "sources": 1,
+  "prev": null
+ },
+ "https://github.com/Pagepro/nexity": {
+  "first": "2026-11-29",
+  "last": "2026-11-29",
+  "sources": 1,
+  "prev": null
+ },
+ "https://introjs.com/": {
+  "first": "2026-11-29",
+  "last": "2026-11-29",
+  "sources": 1,
+  "prev": null
+ },
+ "https://kyo.iroiro.party/en/posts/why-not-tufte-css": {
+  "first": "2026-11-29",
+  "last": "2026-11-29",
+  "sources": 1,
+  "prev": null
+ },
+ "https://kirupa.com/arcade": {
+  "first": "2026-11-29",
+  "last": "2026-11-29",
+  "sources": 1,
+  "prev": null
+ },
+ "https://groups.google.com/g/golang-dev/c/jWSe53fL_dI": {
+  "first": "2026-11-29",
+  "last": "2026-11-29",
+  "sources": 1,
+  "prev": null
+ },
+ "https://go-review.googlesource.com/c/go/+/866013": {
+  "first": "2026-11-29",
+  "last": "2026-11-29",
+  "sources": 1,
+  "prev": null
+ },
+ "https://github.com/golang/go/issues/29561": {
+  "first": "2026-11-29",
+  "last": "2026-11-29",
+  "sources": 1,
+  "prev": null
+ },
+ "https://internals-for-interns.com/posts/go-json-v2": {
+  "first": "2026-11-29",
+  "last": "2026-11-29",
+  "sources": 1,
+  "prev": null
+ },
+ "https://svix.com/blog/why-every-frontier-lab-uses-our-webhook-standard": {
+  "first": "2026-11-29",
+  "last": "2026-11-29",
+  "sources": 1,
+  "prev": null
+ },
+ "https://blog.jetbrains.com/go/2026/11/25/go-by-goland-public-preview": {
+  "first": "2026-11-29",
+  "last": "2026-11-29",
+  "sources": 1,
+  "prev": null
+ },
+ "https://dev.to/nestjs/finding-a-memory-leak-in-a-nestjs-app-in-production-48km": {
+  "first": "2026-11-29",
+  "last": "2026-11-29",
+  "sources": 1,
+  "prev": null
+ },
+ "https://lirantal.com/blog/refactor-fastify-app-testing-growth": {
+  "first": "2026-11-29",
+  "last": "2026-11-29",
+  "sources": 1,
+  "prev": null
+ },
+ "https://devas.life/how-i-fixed-55-bugs-in-a-week-by-making-my-monorepo-more-agent-friendly": {
+  "first": "2026-11-29",
+  "last": "2026-11-29",
+  "sources": 1,
+  "prev": null
+ },
+ "https://lemire.me/blog/2026/11/20/decoding-base64-email-attachments": {
+  "first": "2026-11-29",
+  "last": "2026-11-29",
+  "sources": 1,
+  "prev": null
+ },
+ "https://jimp-dev.github.io/jimp": {
+  "first": "2026-11-29",
+  "last": "2026-11-29",
+  "sources": 1,
+  "prev": null
+ },
+ "https://fingerprint.com/blog/how-to-detect-claude-duet": {
+  "first": "2026-11-29",
+  "last": "2026-11-29",
+  "sources": 1,
+  "prev": null
+ },
+ "https://bencane.com/posts/2026-11-25-failover-often": {
+  "first": "2026-11-29",
+  "last": "2026-11-29",
+  "sources": 2,
+  "prev": null
+ },
+ "https://jannis.io/why-i-cant-sell-you-a-eur1-email-inbox": {
+  "first": "2026-11-29",
+  "last": "2026-11-29",
+  "sources": 2,
+  "prev": null
+ },
+ "https://kolja.rs/algorithm-d": {
+  "first": "2026-11-29",
+  "last": "2026-11-29",
+  "sources": 1,
+  "prev": null
+ },
+ "https://github.com/abedegno/borland-reborn": {
+  "first": "2026-11-29",
+  "last": "2026-11-29",
+  "sources": 1,
+  "prev": null
+ },
+ "https://lesfichesabebert.fr/TeX/metafun/MetaFunPremierPas.html": {
+  "first": "2026-11-29",
+  "last": "2026-11-29",
+  "sources": 1,
+  "prev": null
+ },
+ "https://arxiv.org/abs/2611.27425": {
+  "first": "2026-11-29",
+  "last": "2026-11-29",
+  "sources": 1,
+  "prev": null
+ },
+ "https://github.com/google-antigravity/antigravity-cli/issues/1890": {
+  "first": "2026-11-29",
+  "last": "2026-11-29",
+  "sources": 1,
+  "prev": null
+ },
+ "https://arxiv.org/html/2605.10754": {
+  "first": "2026-11-29",
+  "last": "2026-11-29",
+  "sources": 1,
+  "prev": null
+ },
+ "https://torrentfreak.com/nvidia-seeded-pirated-books-and-shared-them-with-adobe-authors-allege": {
+  "first": "2026-11-29",
+  "last": "2026-11-29",
+  "sources": 1,
+  "prev": null
+ },
+ "https://shud.in/thoughts/build-bulletproof-react-components": {
+  "first": "2026-11-29",
+  "last": "2026-11-29",
+  "sources": 1,
+  "prev": null
+ },
+ "https://sigh.dev/posts/vibecoding-faster-react-tests": {
+  "first": "2026-11-29",
+  "last": "2026-11-29",
+  "sources": 1,
+  "prev": null
+ },
+ "https://gmoniava.com/blog/react-forms-beyond-onsubmit": {
+  "first": "2026-11-29",
+  "last": "2026-11-29",
+  "sources": 1,
+  "prev": null
+ },
+ "https://base44.com/blog/base44-apps-full-stack": {
+  "first": "2026-11-29",
+  "last": "2026-11-29",
+  "sources": 1,
+  "prev": null
+ },
+ "https://expo.dev/blog/ship-to-production-from-your-phone": {
+  "first": "2026-11-29",
+  "last": "2026-11-29",
+  "sources": 1,
+  "prev": null
+ },
+ "https://generativeloaders.com/": {
+  "first": "2026-11-29",
+  "last": "2026-11-29",
+  "sources": 1,
+  "prev": null
+ },
+ "https://metaredux.com/posts/2026/11/25/rubocop-1-93.html": {
+  "first": "2026-11-29",
+  "last": "2026-11-29",
+  "sources": 1,
+  "prev": null
+ },
+ "https://github.com/yippee-fun/phlex/releases/tag/3.0.0.beta1": {
+  "first": "2026-11-29",
+  "last": "2026-11-29",
+  "sources": 1,
+  "prev": null
+ },
+ "https://railsdesigner.com/introducing-bord-a-rails-engine-for-your-dashboard": {
+  "first": "2026-11-29",
+  "last": "2026-11-29",
+  "sources": 1,
+  "prev": null
+ },
+ "https://family-mruby.github.io/": {
+  "first": "2026-11-29",
+  "last": "2026-11-29",
+  "sources": 1,
+  "prev": null
+ },
+ "https://family-mruby.github.io/studio": {
+  "first": "2026-11-29",
+  "last": "2026-11-29",
+  "sources": 1,
+  "prev": null
+ },
+ "https://code.dblock.org/2026/11/23/the-link-is-not-dead-its-behind-cloudflare.html": {
+  "first": "2026-11-29",
+  "last": "2026-11-29",
+  "sources": 1,
+  "prev": null
+ },
+ "https://xetera.dev/article/post-quantum-crypto-is-breaking-gov-censors": {
+  "first": "2026-11-29",
+  "last": "2026-11-29",
+  "sources": 1,
+  "prev": null
+ },
+ "https://verified-garbage.dev/posts/announcing-verified-garbage": {
+  "first": "2026-11-29",
+  "last": "2026-11-29",
+  "sources": 1,
+  "prev": null
+ },
+ "https://shkspr.mobi/blog/2026/11/your-family-should-have-a-shared-two-factor-authentication-code": {
+  "first": "2026-11-29",
+  "last": "2026-11-29",
+  "sources": 1,
+  "prev": null
+ },
+ "https://yawn.net/blog/mte-for-mastodon": {
+  "first": "2026-11-29",
+  "last": "2026-11-29",
   "sources": 1,
   "prev": null
  }
