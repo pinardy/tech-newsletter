@@ -31969,15 +31969,15 @@
  },
  "https://evilmartians.com/chronicles/type-errors-cost-our-coding-agents-under-one-percent-of-their-time": {
   "first": "2026-11-27",
-  "last": "2026-11-27",
-  "sources": 2,
-  "prev": null
+  "last": "2026-12-02",
+  "sources": 3,
+  "prev": 2
  },
  "https://zachleat.com/web/npm-audit-report": {
   "first": "2026-11-27",
-  "last": "2026-11-28",
-  "sources": 2,
-  "prev": 1
+  "last": "2026-12-02",
+  "sources": 3,
+  "prev": 2
  },
  "https://ppr.zachleat.dev/": {
   "first": "2026-11-27",
@@ -32245,9 +32245,9 @@
  },
  "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-lambda-nodejs-26": {
   "first": "2026-11-28",
-  "last": "2026-11-28",
-  "sources": 1,
-  "prev": null
+  "last": "2026-12-02",
+  "sources": 2,
+  "prev": 1
  },
  "https://corgea.com/research/cve-2026-133120-133250-133212-124289-fastify-express-middie-reply-from-november-2026": {
   "first": "2026-11-28",
@@ -33001,9 +33001,9 @@
  },
  "https://vercel.com/blog/eve-is-now-generally-available": {
   "first": "2026-12-01",
-  "last": "2026-12-01",
-  "sources": 1,
-  "prev": null
+  "last": "2026-12-02",
+  "sources": 2,
+  "prev": 1
  },
  "https://vcarl.com/sashay": {
   "first": "2026-12-01",
@@ -33062,6 +33062,348 @@
  "https://radar.cloudflare.com/post-quantum": {
   "first": "2026-12-01",
   "last": "2026-12-01",
+  "sources": 1,
+  "prev": null
+ },
+ "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations": {
+  "first": "2026-12-02",
+  "last": "2026-12-02",
+  "sources": 1,
+  "prev": null
+ },
+ "https://requesty.ai/blog/claude-5-minute-prompt-cache": {
+  "first": "2026-12-02",
+  "last": "2026-12-02",
+  "sources": 1,
+  "prev": null
+ },
+ "https://hetzner.com/ai/inference-api": {
+  "first": "2026-12-02",
+  "last": "2026-12-02",
+  "sources": 1,
+  "prev": null
+ },
+ "https://lkml.iu.edu/hypermail/linux/kernel/2611.2/22806.html": {
+  "first": "2026-12-02",
+  "last": "2026-12-02",
+  "sources": 1,
+  "prev": null
+ },
+ "https://infoq.com/presentations/ai-coding-agents-repo-rules": {
+  "first": "2026-12-02",
+  "last": "2026-12-02",
+  "sources": 1,
+  "prev": null
+ },
+ "https://infoq.com/news/2026/12/cloudflare-kitesurf-open-source": {
+  "first": "2026-12-02",
+  "last": "2026-12-02",
+  "sources": 1,
+  "prev": null
+ },
+ "https://infoq.com/articles/mobile-ai-cost-latency-budgets": {
+  "first": "2026-12-02",
+  "last": "2026-12-02",
+  "sources": 1,
+  "prev": null
+ },
+ "https://infoq.com/news/2026/12/qcon-sf-kent-beck-features": {
+  "first": "2026-12-02",
+  "last": "2026-12-02",
+  "sources": 1,
+  "prev": null
+ },
+ "https://infoq.com/presentations/red-hat-agentic-ai-sdlc": {
+  "first": "2026-12-02",
+  "last": "2026-12-02",
+  "sources": 1,
+  "prev": null
+ },
+ "https://pgstack.io/blog/ai-agent-postgres-access": {
+  "first": "2026-12-02",
+  "last": "2026-12-02",
+  "sources": 1,
+  "prev": null
+ },
+ "https://twitter.com/complex_maths/status/2126864616538165581": {
+  "first": "2026-12-02",
+  "last": "2026-12-02",
+  "sources": 1,
+  "prev": null
+ },
+ "https://adventofcve.com/": {
+  "first": "2026-12-02",
+  "last": "2026-12-02",
+  "sources": 1,
+  "prev": null
+ },
+ "https://blog.cloudflare.com/open-clairic": {
+  "first": "2026-12-02",
+  "last": "2026-12-02",
+  "sources": 1,
+  "prev": null
+ },
+ "https://aws.amazon.com/about-aws/whats-new/2026/12/agentcore-harness-amazon-ergo": {
+  "first": "2026-12-02",
+  "last": "2026-12-02",
+  "sources": 1,
+  "prev": null
+ },
+ "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-assurance-ga": {
+  "first": "2026-12-02",
+  "last": "2026-12-02",
+  "sources": 1,
+  "prev": null
+ },
+ "https://aws.amazon.com/about-aws/whats-new/2026/12/continuum-software-supply-chain-preview": {
+  "first": "2026-12-02",
+  "last": "2026-12-02",
+  "sources": 1,
+  "prev": null
+ },
+ "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-agent-registry-fleet-view-governance": {
+  "first": "2026-12-02",
+  "last": "2026-12-02",
+  "sources": 1,
+  "prev": null
+ },
+ "https://aws.amazon.com/about-aws/whats-new/2026/12/agentcore-runtime-strands-box": {
+  "first": "2026-12-02",
+  "last": "2026-12-02",
+  "sources": 1,
+  "prev": null
+ },
+ "https://aws.amazon.com/about-aws/whats-new/2026/12/agentcore-agent-fleet-cost-visibility": {
+  "first": "2026-12-02",
+  "last": "2026-12-02",
+  "sources": 1,
+  "prev": null
+ },
+ "https://infoq.com/news/2026/12/aws-strands-rust-preview": {
+  "first": "2026-12-02",
+  "last": "2026-12-02",
+  "sources": 1,
+  "prev": null
+ },
+ "https://markwylde.com/quackui": {
+  "first": "2026-12-02",
+  "last": "2026-12-02",
+  "sources": 1,
+  "prev": null
+ },
+ "https://kubernetes.io/blog/2026/12/01/using-psi-to-diagnose-kubernetes-resource-contention": {
+  "first": "2026-12-02",
+  "last": "2026-12-02",
+  "sources": 1,
+  "prev": null
+ },
+ "https://youtu.be/0a8QPrTsUFg": {
+  "first": "2026-12-02",
+  "last": "2026-12-02",
+  "sources": 1,
+  "prev": null
+ },
+ "https://blog.github.com/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review": {
+  "first": "2026-12-02",
+  "last": "2026-12-02",
+  "sources": 1,
+  "prev": null
+ },
+ "https://blog.github.com/security/vulnerability-research/private-vulnerability-reporting-is-reshaping-open-source-security-on-github": {
+  "first": "2026-12-02",
+  "last": "2026-12-02",
+  "sources": 1,
+  "prev": null
+ },
+ "https://blog.github.com/news-insights/company-news/art-of-play-in-the-age-of-ai": {
+  "first": "2026-12-02",
+  "last": "2026-12-02",
+  "sources": 1,
+  "prev": null
+ },
+ "https://blog.github.com/ai-and-ml/github-copilot/how-to-choose-the-next-safe-step-in-application-modernization": {
+  "first": "2026-12-02",
+  "last": "2026-12-02",
+  "sources": 1,
+  "prev": null
+ },
+ "https://dunin.dundns.eu/": {
+  "first": "2026-12-02",
+  "last": "2026-12-02",
+  "sources": 1,
+  "prev": null
+ },
+ "https://superlogical.com/rex/docs/build/program-resume": {
+  "first": "2026-12-02",
+  "last": "2026-12-02",
+  "sources": 1,
+  "prev": null
+ },
+ "https://github.com/vercel/next.js/pull/101695": {
+  "first": "2026-12-02",
+  "last": "2026-12-02",
+  "sources": 1,
+  "prev": null
+ },
+ "https://adventofcode.com/2026": {
+  "first": "2026-12-02",
+  "last": "2026-12-02",
+  "sources": 3,
+  "prev": null
+ },
+ "https://adventofcode.com/": {
+  "first": "2026-12-02",
+  "last": "2026-12-02",
+  "sources": 3,
+  "prev": null
+ },
+ "https://tables.datahub.io/": {
+  "first": "2026-12-02",
+  "last": "2026-12-02",
+  "sources": 1,
+  "prev": null
+ },
+ "https://svelte.dev/blog/ten-years-of-svelte": {
+  "first": "2026-12-02",
+  "last": "2026-12-02",
+  "sources": 2,
+  "prev": null
+ },
+ "https://datahub.io/blog/javascript-table-library-bakeoff": {
+  "first": "2026-12-02",
+  "last": "2026-12-02",
+  "sources": 1,
+  "prev": null
+ },
+ "https://master.dev/courses/getting-a-job-v4": {
+  "first": "2026-12-02",
+  "last": "2026-12-02",
+  "sources": 1,
+  "prev": null
+ },
+ "https://hammerspoon.org/": {
+  "first": "2026-12-02",
+  "last": "2026-12-02",
+  "sources": 1,
+  "prev": null
+ },
+ "https://hammerspoon.org/2/main/js/getting-started.html": {
+  "first": "2026-12-02",
+  "last": "2026-12-02",
+  "sources": 1,
+  "prev": null
+ },
+ "https://infoq.com/news/2026/12/optimizely-malware-attack": {
+  "first": "2026-12-02",
+  "last": "2026-12-02",
+  "sources": 1,
+  "prev": null
+ },
+ "https://infoq.com/news/2026/11/kuberay-cncf-sandbox": {
+  "first": "2026-12-02",
+  "last": "2026-12-02",
+  "sources": 1,
+  "prev": null
+ },
+ "https://astral.sh/blog/ty-1.0": {
+  "first": "2026-12-02",
+  "last": "2026-12-02",
+  "sources": 2,
+  "prev": null
+ },
+ "https://atproto.com/blog/the-spaces-public-beta-is-now-live": {
+  "first": "2026-12-02",
+  "last": "2026-12-02",
+  "sources": 2,
+  "prev": null
+ },
+ "https://github.com/tinygo-org/tinygo/releases/tag/v0.45.0": {
+  "first": "2026-12-02",
+  "last": "2026-12-02",
+  "sources": 1,
+  "prev": null
+ },
+ "https://cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html": {
+  "first": "2026-12-02",
+  "last": "2026-12-02",
+  "sources": 1,
+  "prev": null
+ },
+ "https://deepmind.google/models/gemma/cellgemma": {
+  "first": "2026-12-02",
+  "last": "2026-12-02",
+  "sources": 1,
+  "prev": null
+ },
+ "https://infoq.com/news/2026/12/xctest-swift-testing-migration": {
+  "first": "2026-12-02",
+  "last": "2026-12-02",
+  "sources": 1,
+  "prev": null
+ },
+ "https://joshwcomeau.com/css/bevel-corners": {
+  "first": "2026-12-02",
+  "last": "2026-12-02",
+  "sources": 1,
+  "prev": null
+ },
+ "https://datagubbe.se/keycurcab": {
+  "first": "2026-12-02",
+  "last": "2026-12-02",
+  "sources": 1,
+  "prev": null
+ },
+ "https://octet-stream.net/b/scb/2026-11-29-take-care-redacting-webp-images.html": {
+  "first": "2026-12-02",
+  "last": "2026-12-02",
+  "sources": 1,
+  "prev": null
+ },
+ "https://github.com/tc39/ecma426/blob/main/proposals/scopes.md": {
+  "first": "2026-12-02",
+  "last": "2026-12-02",
+  "sources": 1,
+  "prev": null
+ },
+ "https://sourceware.org/pipermail/gdb/2026-December/052392.html": {
+  "first": "2026-12-02",
+  "last": "2026-12-02",
+  "sources": 1,
+  "prev": null
+ },
+ "https://harelang.org/blog/2026-12-01-hare-0.26.3-released": {
+  "first": "2026-12-02",
+  "last": "2026-12-02",
+  "sources": 1,
+  "prev": null
+ },
+ "https://infoq.com/news/2026/12/huggingface-harness-adapters": {
+  "first": "2026-12-02",
+  "last": "2026-12-02",
+  "sources": 1,
+  "prev": null
+ },
+ "https://github.com/QuixiAI/nvdriver": {
+  "first": "2026-12-02",
+  "last": "2026-12-02",
+  "sources": 1,
+  "prev": null
+ },
+ "https://laravel.com/blog/introducing-laravel-for-rust": {
+  "first": "2026-12-02",
+  "last": "2026-12-02",
+  "sources": 1,
+  "prev": null
+ },
+ "https://shubs.io/can-we-stop-with-the-vulnerability-fear-uncertainty-and-doubt-please": {
+  "first": "2026-12-02",
+  "last": "2026-12-02",
+  "sources": 1,
+  "prev": null
+ },
+ "https://age-encryption.org/pq-warning": {
+  "first": "2026-12-02",
+  "last": "2026-12-02",
   "sources": 1,
   "prev": null
  }
