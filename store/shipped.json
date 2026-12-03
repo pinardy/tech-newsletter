@@ -33289,9 +33289,9 @@
  },
  "https://hammerspoon.org/2/main/js/getting-started.html": {
   "first": "2026-12-02",
-  "last": "2026-12-02",
-  "sources": 1,
-  "prev": null
+  "last": "2026-12-03",
+  "sources": 2,
+  "prev": 1
  },
  "https://infoq.com/news/2026/12/optimizely-malware-attack": {
   "first": "2026-12-02",
@@ -33343,9 +33343,9 @@
  },
  "https://joshwcomeau.com/css/bevel-corners": {
   "first": "2026-12-02",
-  "last": "2026-12-02",
-  "sources": 1,
-  "prev": null
+  "last": "2026-12-03",
+  "sources": 2,
+  "prev": 1
  },
  "https://datagubbe.se/keycurcab": {
   "first": "2026-12-02",
@@ -33404,6 +33404,366 @@
  "https://age-encryption.org/pq-warning": {
   "first": "2026-12-02",
   "last": "2026-12-02",
+  "sources": 1,
+  "prev": null
+ },
+ "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html": {
+  "first": "2026-12-03",
+  "last": "2026-12-03",
+  "sources": 2,
+  "prev": null
+ },
+ "https://ai-killchain.airwars.org/": {
+  "first": "2026-12-03",
+  "last": "2026-12-03",
+  "sources": 1,
+  "prev": null
+ },
+ "https://dwarkesh.com/p/no-internal-external-gap": {
+  "first": "2026-12-03",
+  "last": "2026-12-03",
+  "sources": 1,
+  "prev": null
+ },
+ "https://eugenrochko.com/robots": {
+  "first": "2026-12-03",
+  "last": "2026-12-03",
+  "sources": 1,
+  "prev": null
+ },
+ "https://cottageindustry.ai/p/ai-adoption-is-an-org-design-problem": {
+  "first": "2026-12-03",
+  "last": "2026-12-03",
+  "sources": 1,
+  "prev": null
+ },
+ "https://gamemaker.io/en/blog/gamemaker-ai-contributions": {
+  "first": "2026-12-03",
+  "last": "2026-12-03",
+  "sources": 1,
+  "prev": null
+ },
+ "https://infoq.com/news/2026/12/digitalocean-microvms": {
+  "first": "2026-12-03",
+  "last": "2026-12-03",
+  "sources": 1,
+  "prev": null
+ },
+ "https://infoq.com/news/2026/12/judging-ai-output": {
+  "first": "2026-12-03",
+  "last": "2026-12-03",
+  "sources": 1,
+  "prev": null
+ },
+ "https://infoq.com/articles/scoring-ai-test-automation": {
+  "first": "2026-12-03",
+  "last": "2026-12-03",
+  "sources": 1,
+  "prev": null
+ },
+ "https://infoq.com/news/2026/12/e2e-agent-tests": {
+  "first": "2026-12-03",
+  "last": "2026-12-03",
+  "sources": 1,
+  "prev": null
+ },
+ "https://blog.cloudflare.com/project-quantum-leap": {
+  "first": "2026-12-03",
+  "last": "2026-12-03",
+  "sources": 2,
+  "prev": null
+ },
+ "https://aws.amazon.com/about-aws/whats-new/2026/12/ops-agent-code-change-analysis": {
+  "first": "2026-12-03",
+  "last": "2026-12-03",
+  "sources": 1,
+  "prev": null
+ },
+ "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-context-is-now-generally-available": {
+  "first": "2026-12-03",
+  "last": "2026-12-03",
+  "sources": 2,
+  "prev": null
+ },
+ "https://infoq.com/news/2026/12/aws-context-ga": {
+  "first": "2026-12-03",
+  "last": "2026-12-03",
+  "sources": 2,
+  "prev": null
+ },
+ "https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-postgresql-branching-preview": {
+  "first": "2026-12-03",
+  "last": "2026-12-03",
+  "sources": 1,
+  "prev": null
+ },
+ "https://aws.amazon.com/about-aws/whats-new/2026/12/announcing-AWS-ops-agent-for-networking-preview": {
+  "first": "2026-12-03",
+  "last": "2026-12-03",
+  "sources": 1,
+  "prev": null
+ },
+ "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-ops-agent-finops": {
+  "first": "2026-12-03",
+  "last": "2026-12-03",
+  "sources": 1,
+  "prev": null
+ },
+ "https://aws.amazon.com/about-aws/whats-new/2026/12/announcing-database-cluster-groups-amazon-aurora-mysql-preview": {
+  "first": "2026-12-03",
+  "last": "2026-12-03",
+  "sources": 1,
+  "prev": null
+ },
+ "https://tigerdata.com/timescaledb": {
+  "first": "2026-12-03",
+  "last": "2026-12-03",
+  "sources": 2,
+  "prev": null
+ },
+ "https://progrium.xyz/articles/2026/single-binary-postgres": {
+  "first": "2026-12-03",
+  "last": "2026-12-03",
+  "sources": 1,
+  "prev": null
+ },
+ "https://tapoueh.org/blog/2026/12/what-changes-for-sql-in-postgresql-19": {
+  "first": "2026-12-03",
+  "last": "2026-12-03",
+  "sources": 1,
+  "prev": null
+ },
+ "https://git.postgresql.org/gitweb?p=postgresql.git%3Ba%3Dcommit%3Bh%3D6a0a66b3e7ac394c499708b790effea9a564ef0d": {
+  "first": "2026-12-03",
+  "last": "2026-12-03",
+  "sources": 1,
+  "prev": null
+ },
+ "https://postgresql.org/message-id/flat/CAFiTN-u5D5o_AGNbHRZHaOqAMWkxLf%2BhSk_r9X3gv6HbLOB5%2Bg%40mail.gmail.com": {
+  "first": "2026-12-03",
+  "last": "2026-12-03",
+  "sources": 1,
+  "prev": null
+ },
+ "https://incident.io/blog/the-side-quest-that-freed-10-of-our-database": {
+  "first": "2026-12-03",
+  "last": "2026-12-03",
+  "sources": 1,
+  "prev": null
+ },
+ "https://blog.cloudflare.com/varlock-joins-cloudflare": {
+  "first": "2026-12-03",
+  "last": "2026-12-03",
+  "sources": 1,
+  "prev": null
+ },
+ "https://blog.github.com/security/application-security/how-do-you-build-securely-when-ai-is-writing-more-of-the-code": {
+  "first": "2026-12-03",
+  "last": "2026-12-03",
+  "sources": 1,
+  "prev": null
+ },
+ "https://infoq.com/news/2026/12/uber-generalized-ads-marketplace": {
+  "first": "2026-12-03",
+  "last": "2026-12-03",
+  "sources": 1,
+  "prev": null
+ },
+ "https://stripe.com/blog/launch-global-cards-faster-with-stripes-managed-stablecoin-card-program": {
+  "first": "2026-12-03",
+  "last": "2026-12-03",
+  "sources": 1,
+  "prev": null
+ },
+ "https://htmhell.dev/adventcalendar": {
+  "first": "2026-12-03",
+  "last": "2026-12-03",
+  "sources": 2,
+  "prev": null
+ },
+ "https://htmhell.dev/adventcalendar/2026/1": {
+  "first": "2026-12-03",
+  "last": "2026-12-03",
+  "sources": 2,
+  "prev": null
+ },
+ "https://dbushell.com/2026/11/30/no-javascript-november-challenge": {
+  "first": "2026-12-03",
+  "last": "2026-12-03",
+  "sources": 2,
+  "prev": null
+ },
+ "https://github.com/github/hotkey": {
+  "first": "2026-12-03",
+  "last": "2026-12-03",
+  "sources": 2,
+  "prev": null
+ },
+ "https://kitsonkelly.com/posts/demise-of-deno": {
+  "first": "2026-12-03",
+  "last": "2026-12-03",
+  "sources": 2,
+  "prev": null
+ },
+ "https://jonchurch.com/npm-global-trend": {
+  "first": "2026-12-03",
+  "last": "2026-12-03",
+  "sources": 2,
+  "prev": null
+ },
+ "https://blog.github.com/changelog/2026-11-30-npm-batch-approval-releases-for-staged-packages": {
+  "first": "2026-12-03",
+  "last": "2026-12-03",
+  "sources": 2,
+  "prev": null
+ },
+ "https://infohawk.com/news/2026-11-27-black-friday-webrtc-skimmer": {
+  "first": "2026-12-03",
+  "last": "2026-12-03",
+  "sources": 1,
+  "prev": null
+ },
+ "https://nodejs.org/en/blog/release/v26.14.0": {
+  "first": "2026-12-03",
+  "last": "2026-12-03",
+  "sources": 1,
+  "prev": null
+ },
+ "https://spring.io/blog/2026/12/03/a-bootiful-podcast-vaadin": {
+  "first": "2026-12-03",
+  "last": "2026-12-03",
+  "sources": 1,
+  "prev": null
+ },
+ "https://spring.io/blog/2026/12/03/spring-ai-agent-announcement": {
+  "first": "2026-12-03",
+  "last": "2026-12-03",
+  "sources": 1,
+  "prev": null
+ },
+ "https://infoq.com/news/2026/12/datadog-java-report-2026": {
+  "first": "2026-12-03",
+  "last": "2026-12-03",
+  "sources": 1,
+  "prev": null
+ },
+ "https://spring.io/blog/2026/12/01/stream-source-announcement": {
+  "first": "2026-12-03",
+  "last": "2026-12-03",
+  "sources": 1,
+  "prev": null
+ },
+ "https://dev.to/nestjs/looking-for-an-express-alternative-nestjs-can-now-run-without-express-4533": {
+  "first": "2026-12-03",
+  "last": "2026-12-03",
+  "sources": 1,
+  "prev": null
+ },
+ "https://sentry.io/resources/metrics-workshop": {
+  "first": "2026-12-03",
+  "last": "2026-12-03",
+  "sources": 1,
+  "prev": null
+ },
+ "https://github.com/isaacs/node-tar/issues/482": {
+  "first": "2026-12-03",
+  "last": "2026-12-03",
+  "sources": 1,
+  "prev": null
+ },
+ "https://8e9f.github.io/amber_eye": {
+  "first": "2026-12-03",
+  "last": "2026-12-03",
+  "sources": 2,
+  "prev": null
+ },
+ "https://science.org/content/blog-post/stop-it-just-stop-it": {
+  "first": "2026-12-03",
+  "last": "2026-12-03",
+  "sources": 1,
+  "prev": null
+ },
+ "https://wsj.com/economy/jobs/american-workers-gross-domestic-income-73176236": {
+  "first": "2026-12-03",
+  "last": "2026-12-03",
+  "sources": 1,
+  "prev": null
+ },
+ "https://github.com/welcome-to-the-sunny-side/misa77/tree/main": {
+  "first": "2026-12-03",
+  "last": "2026-12-03",
+  "sources": 1,
+  "prev": null
+ },
+ "https://ut-infraai.github.io/2026/12/01/agent-harnesses-need-their-ebpf": {
+  "first": "2026-12-03",
+  "last": "2026-12-03",
+  "sources": 1,
+  "prev": null
+ },
+ "https://words.filippo.io/nsa-advisory": {
+  "first": "2026-12-03",
+  "last": "2026-12-03",
+  "sources": 1,
+  "prev": null
+ },
+ "https://ergaster.org/thoughts/pimalaya-first-stable-release": {
+  "first": "2026-12-03",
+  "last": "2026-12-03",
+  "sources": 1,
+  "prev": null
+ },
+ "https://cachebag.sh/journal/palindrome": {
+  "first": "2026-12-03",
+  "last": "2026-12-03",
+  "sources": 1,
+  "prev": null
+ },
+ "https://ergaster.org/thoughts/mitos-helix-successor": {
+  "first": "2026-12-03",
+  "last": "2026-12-03",
+  "sources": 1,
+  "prev": null
+ },
+ "https://linuxgazette.net/issue43/jacobowitz.xfce.html": {
+  "first": "2026-12-03",
+  "last": "2026-12-03",
+  "sources": 1,
+  "prev": null
+ },
+ "https://twitter.com/FortniteStatus/status/2128130519758234032": {
+  "first": "2026-12-03",
+  "last": "2026-12-03",
+  "sources": 1,
+  "prev": null
+ },
+ "https://nixos.org/blog/announcements/2026/nixos-2611": {
+  "first": "2026-12-03",
+  "last": "2026-12-03",
+  "sources": 1,
+  "prev": null
+ },
+ "https://nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation": {
+  "first": "2026-12-03",
+  "last": "2026-12-03",
+  "sources": 2,
+  "prev": null
+ },
+ "https://openai.com/index/joint-statement-post-quantum-cryptography": {
+  "first": "2026-12-03",
+  "last": "2026-12-03",
+  "sources": 1,
+  "prev": null
+ },
+ "https://openssh.org/pq.html": {
+  "first": "2026-12-03",
+  "last": "2026-12-03",
+  "sources": 1,
+  "prev": null
+ },
+ "https://npr.org/2026/12/01/nx-s1-6059384/congress-nvidia-jensen-huang-hearings": {
+  "first": "2026-12-03",
+  "last": "2026-12-03",
   "sources": 1,
   "prev": null
  }
