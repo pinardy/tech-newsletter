@@ -75,7 +75,7 @@
   "name": "r/programming",
   "status": "error: HTTPError: HTTP Error 404: Not Found",
   "items": 0,
-  "at": "2026-12-04T21:25:11+00:00"
+  "at": "2026-12-05T01:39:02+00:00"
  },
  "infoq": {
   "name": "InfoQ",
@@ -85,9 +85,9 @@
  },
  "changelog": {
   "name": "Changelog",
-  "status": "ok",
-  "items": 50,
-  "at": "2026-12-04T13:30:43+00:00"
+  "status": "not modified",
+  "items": 0,
+  "at": "2026-12-05T01:39:02+00:00"
  },
  "cloudflare": {
   "name": "Cloudflare",
