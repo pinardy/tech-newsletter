@@ -34180,5 +34180,449 @@
   "last": "2026-12-04",
   "sources": 1,
   "prev": null
+ },
+ "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "sources": 1,
+  "prev": null
+ },
+ "https://newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "sources": 1,
+  "prev": null
+ },
+ "https://echo.ls/dots-cwc": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "sources": 1,
+  "prev": null
+ },
+ "https://futurism.com/artificial-intelligence/openai-financial-trouble": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "sources": 1,
+  "prev": null
+ },
+ "https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "sources": 1,
+  "prev": null
+ },
+ "https://claude.com/resources/articles/introducing-personal-finance-in-claude": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "sources": 1,
+  "prev": null
+ },
+ "https://aws.amazon.com/about-aws/whats-new/2026/12/ai-factories-frontiermodels-on-premises": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "sources": 1,
+  "prev": null
+ },
+ "https://aws.amazon.com/about-aws/whats-new/2026/12/claude-managed-agents-amazon-bedrock-preview": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "sources": 1,
+  "prev": null
+ },
+ "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-ergo-open-weight-foundation-model-amazon-bedrock": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "sources": 1,
+  "prev": null
+ },
+ "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-codedeploy-agent-now-supports-macos": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "sources": 1,
+  "prev": null
+ },
+ "https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-postgresql-s3-tables-preview": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "sources": 1,
+  "prev": null
+ },
+ "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ses-global-shared-delivery": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "sources": 1,
+  "prev": null
+ },
+ "https://infoq.com/news/2026/12/quepaxa-consensus-algorithm": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "sources": 1,
+  "prev": null
+ },
+ "https://stormatics.tech/blogs/postgresql-copy": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "sources": 1,
+  "prev": null
+ },
+ "https://ardentperf.com/2026/11/30/introducing-cnpg-extensions-catalog": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "sources": 1,
+  "prev": null
+ },
+ "https://github.com/Zabaca/peat": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "sources": 1,
+  "prev": null
+ },
+ "https://cnpg-extensions.github.io/": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "sources": 1,
+  "prev": null
+ },
+ "https://github.com/embeddable-hq/mason-data": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "sources": 1,
+  "prev": null
+ },
+ "https://developer-api.foxit.com/developer-blogs/api-guides-tutorials/amazon-textract-alternatives": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "sources": 1,
+  "prev": null
+ },
+ "https://blog.master.dev/is-declaring-types-for-css-custom-properties-with-property-a-best-practice": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "sources": 1,
+  "prev": null
+ },
+ "https://css-tricks.com/using-light-dark-without-getting-caught-out": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "sources": 1,
+  "prev": null
+ },
+ "https://kirupa.com/html5/css_units.htm": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "sources": 1,
+  "prev": null
+ },
+ "https://tinybrowser.ericc.ch/": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "sources": 1,
+  "prev": null
+ },
+ "https://blog.darlinghq.org/2026/12/03/steam-webkit-and-the-road-to-mac-os-9": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "sources": 1,
+  "prev": null
+ },
+ "https://shannadige.com/blog/performance-is-design": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "sources": 1,
+  "prev": null
+ },
+ "https://smashingmagazine.com/2026/12/building-personal-cross-browser-testing-checklist": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "sources": 1,
+  "prev": null
+ },
+ "https://developer.mescius.com/wijmo/pm-office-hours": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "sources": 1,
+  "prev": null
+ },
+ "https://go.antonz.org/go1.28": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "sources": 1,
+  "prev": null
+ },
+ "https://groups.google.com/g/golang-announce/c/ax3cn9uKFxM/m/ipypek46BQAJ": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "sources": 1,
+  "prev": null
+ },
+ "https://github.com/golang/go/issues/83550": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "sources": 1,
+  "prev": null
+ },
+ "https://theconsensus.dev/p/2026/11/15/cgos-pointer-check.html": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "sources": 1,
+  "prev": null
+ },
+ "https://github.com/golang/go/issues/82456": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "sources": 1,
+  "prev": null
+ },
+ "https://wails.io/blog/monthly-update-december-2026": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "sources": 1,
+  "prev": null
+ },
+ "https://baseballyama.github.io/rsvelte": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "sources": 1,
+  "prev": null
+ },
+ "https://tangled.org/nibling.dev/typestrip": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "sources": 1,
+  "prev": null
+ },
+ "https://datasette.io/": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "sources": 1,
+  "prev": null
+ },
+ "https://fullstackoptimization.com/a/googlebot-249-file-rendering-limit": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "sources": 1,
+  "prev": null
+ },
+ "https://expo.dev/blog/introducing-expo-simulators-cloud-simulators-built-for-agents": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "sources": 1,
+  "prev": null
+ },
+ "https://youtube.com/watch?v=rFjkGBYDIP0": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "sources": 1,
+  "prev": null
+ },
+ "https://github.com/nodejs/node/pull/67778": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "sources": 1,
+  "prev": null
+ },
+ "https://jomi-se.com/posts/nodejs-event-loop-delay-monitor": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "sources": 1,
+  "prev": null
+ },
+ "https://undefinedstack.com/dives/node-event-loop": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "sources": 1,
+  "prev": null
+ },
+ "https://nodejs.org/en/blog/vulnerability/december-2026-security-releases": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "sources": 1,
+  "prev": null
+ },
+ "https://databricks.com/blog/what-5400-malicious-npm-packages-reveal-about-software-supply-chain-risk-2026": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "sources": 1,
+  "prev": null
+ },
+ "https://crawlee.dev/": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "sources": 1,
+  "prev": null
+ },
+ "https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "sources": 1,
+  "prev": null
+ },
+ "https://polyproto.org/blog/2026/12/04/pqc-situation": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "sources": 1,
+  "prev": null
+ },
+ "https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "sources": 1,
+  "prev": null
+ },
+ "https://modulovalue.com/blog/vectorizing-ascii-decoding": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "sources": 1,
+  "prev": null
+ },
+ "https://youtu.be/0eosFpn0ywo": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "sources": 1,
+  "prev": null
+ },
+ "https://fzakaria.com/2026/12/04/software-purpose-built-for-nix": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "sources": 1,
+  "prev": null
+ },
+ "https://ziglang.org/devlog/2026": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "sources": 1,
+  "prev": null
+ },
+ "https://bspicesim.com/": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "sources": 1,
+  "prev": null
+ },
+ "https://microsoft.github.io/FreeHand": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "sources": 1,
+  "prev": null
+ },
+ "https://calmatters.digitaldemocracy.org/bills/b-29278": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "sources": 1,
+  "prev": null
+ },
+ "https://tornikeo.com/your-attention-costs-100k": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "sources": 1,
+  "prev": null
+ },
+ "https://onlineservices.epicgames.com/news/eac-linux-v2-brings-fortnite-to-linux-in-beta": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "sources": 1,
+  "prev": null
+ },
+ "https://github.com/react/react/pulls": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "sources": 1,
+  "prev": null
+ },
+ "https://github.com/shadcn-ui/ui/releases/tag/shadcn%404.24.0": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "sources": 1,
+  "prev": null
+ },
+ "https://storybook.js.org/blog/storybook-11": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "sources": 1,
+  "prev": null
+ },
+ "https://engineering.zalando.com/posts/2026/11/doubling-down-on-one-codebase.html": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "sources": 1,
+  "prev": null
+ },
+ "https://reactnavigation.org/blog/2026/11/28/problem-of-safe-areas": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "sources": 1,
+  "prev": null
+ },
+ "https://marmelab.com/blog/2026/12/03/react-loves-web-components-mostly.html": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "sources": 1,
+  "prev": null
+ },
+ "https://infoq.com/news/2026/12/google-abfs-large-git-repos": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "sources": 1,
+  "prev": null
+ },
+ "https://paagman.dev/lock-away-rails-credentials-key": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "sources": 1,
+  "prev": null
+ },
+ "https://github.com/rails/rails/pull/59772": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "sources": 1,
+  "prev": null
+ },
+ "https://github.com/rails/rails/pull/59755": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "sources": 1,
+  "prev": null
+ },
+ "https://evilmartians.com/chronicles/what-laravel-cloud-offers-the-rails-community-and-notes-from-a-real-migration": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "sources": 1,
+  "prev": null
+ },
+ "https://laravel.com/blog/ruby-on-rails-on-laravel-cloud": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "sources": 1,
+  "prev": null
+ },
+ "https://blog.arkency.com/im-not-convinced-by-rust-in-2026": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "sources": 1,
+  "prev": null
+ },
+ "https://blog.euhe.eu/posts/second-hand-router-backdoor": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "sources": 2,
+  "prev": null
+ },
+ "https://melurna.com/research/psa-online-forms-can-collect-your-data-even-if-you-never-hit-submit": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "sources": 1,
+  "prev": null
+ },
+ "https://blog.cr.yp.to/20220805-nsa.html": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "sources": 1,
+  "prev": null
+ },
+ "https://rustfoundation.org/media/rust-post-quantum-cryptography-and-you": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "sources": 1,
+  "prev": null
  }
 }
