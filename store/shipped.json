@@ -34624,5 +34624,365 @@
   "last": "2026-12-05",
   "sources": 1,
   "prev": null
+ },
+ "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb": {
+  "first": "2026-12-06",
+  "last": "2026-12-06",
+  "sources": 1,
+  "prev": null
+ },
+ "https://twitter.com/ns123abc/status/2128911006709457268": {
+  "first": "2026-12-06",
+  "last": "2026-12-06",
+  "sources": 1,
+  "prev": null
+ },
+ "https://anthropic.com/news/joint-statement-cryptography": {
+  "first": "2026-12-06",
+  "last": "2026-12-06",
+  "sources": 1,
+  "prev": null
+ },
+ "https://lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals": {
+  "first": "2026-12-06",
+  "last": "2026-12-06",
+  "sources": 1,
+  "prev": null
+ },
+ "https://mistral.ai/products/vibe": {
+  "first": "2026-12-06",
+  "last": "2026-12-06",
+  "sources": 1,
+  "prev": null
+ },
+ "https://infoq.com/news/2026/12/aws-reinvent-2026-highlights": {
+  "first": "2026-12-06",
+  "last": "2026-12-06",
+  "sources": 1,
+  "prev": null
+ },
+ "https://serfatysylvia.github.io/AI-proofs-commentary/AI-proofs-commentary.pdf": {
+  "first": "2026-12-06",
+  "last": "2026-12-06",
+  "sources": 1,
+  "prev": null
+ },
+ "https://eastsidewatch.com/news/2026/11/redmond-police-secretly-implemented-ai-mass-surveillance": {
+  "first": "2026-12-06",
+  "last": "2026-12-06",
+  "sources": 1,
+  "prev": null
+ },
+ "https://infoq.com/news/2026/12/azure-local-sovereign-ignite": {
+  "first": "2026-12-06",
+  "last": "2026-12-06",
+  "sources": 1,
+  "prev": null
+ },
+ "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-bedrock-glm-5-4": {
+  "first": "2026-12-06",
+  "last": "2026-12-06",
+  "sources": 1,
+  "prev": null
+ },
+ "https://aws.amazon.com/about-aws/whats-new/2026/12/openai-daybreak-red-6-cyber-blue-6-sol-luna-on-amazon-bedrock": {
+  "first": "2026-12-06",
+  "last": "2026-12-06",
+  "sources": 1,
+  "prev": null
+ },
+ "https://aws.amazon.com/about-aws/whats-new/2026/12/agentcore-policy-3-p-guardrails": {
+  "first": "2026-12-06",
+  "last": "2026-12-06",
+  "sources": 1,
+  "prev": null
+ },
+ "https://aws.amazon.com/about-aws/whats-new/2026/12/private-ca-service-affiliated-mode": {
+  "first": "2026-12-06",
+  "last": "2026-12-06",
+  "sources": 1,
+  "prev": null
+ },
+ "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-athena-now-powered-by-duckdb": {
+  "first": "2026-12-06",
+  "last": "2026-12-06",
+  "sources": 1,
+  "prev": null
+ },
+ "https://aws.amazon.com/about-aws/whats-new/2026/12/redshift-serverless-express-configuration": {
+  "first": "2026-12-06",
+  "last": "2026-12-06",
+  "sources": 1,
+  "prev": null
+ },
+ "https://htmhell.dev/adventcalendar/2026/2": {
+  "first": "2026-12-06",
+  "last": "2026-12-06",
+  "sources": 1,
+  "prev": null
+ },
+ "https://michidk.github.io/sidebyside": {
+  "first": "2026-12-06",
+  "last": "2026-12-06",
+  "sources": 1,
+  "prev": null
+ },
+ "https://amicons.design/": {
+  "first": "2026-12-06",
+  "last": "2026-12-06",
+  "sources": 1,
+  "prev": null
+ },
+ "https://github.com/petekp/tw-fade": {
+  "first": "2026-12-06",
+  "last": "2026-12-06",
+  "sources": 1,
+  "prev": null
+ },
+ "https://astro-reveal.nicopicotto.dev/": {
+  "first": "2026-12-06",
+  "last": "2026-12-06",
+  "sources": 1,
+  "prev": null
+ },
+ "https://equinox.netigen.com/": {
+  "first": "2026-12-06",
+  "last": "2026-12-06",
+  "sources": 1,
+  "prev": null
+ },
+ "https://dayio.dev/posts/introduction-to-ebpf-with-go": {
+  "first": "2026-12-06",
+  "last": "2026-12-06",
+  "sources": 1,
+  "prev": null
+ },
+ "https://peng.fyi/post/gomaxprocs-for-small-go-programs": {
+  "first": "2026-12-06",
+  "last": "2026-12-06",
+  "sources": 1,
+  "prev": null
+ },
+ "https://huseyinbabal.dev/posts/go-scheduler-goroutines-under-the-hood": {
+  "first": "2026-12-06",
+  "last": "2026-12-06",
+  "sources": 1,
+  "prev": null
+ },
+ "https://tinygo.org/blog/2026/tinygo-0.45-reflect-on-this": {
+  "first": "2026-12-06",
+  "last": "2026-12-06",
+  "sources": 1,
+  "prev": null
+ },
+ "https://datadoghq.com/blog/open-source-pg-proxy": {
+  "first": "2026-12-06",
+  "last": "2026-12-06",
+  "sources": 1,
+  "prev": null
+ },
+ "https://github.com/mvdan/sh": {
+  "first": "2026-12-06",
+  "last": "2026-12-06",
+  "sources": 1,
+  "prev": null
+ },
+ "https://meowni.ca/posts/metronomes": {
+  "first": "2026-12-06",
+  "last": "2026-12-06",
+  "sources": 1,
+  "prev": null
+ },
+ "https://developer.mescius.com/devcember": {
+  "first": "2026-12-06",
+  "last": "2026-12-06",
+  "sources": 1,
+  "prev": null
+ },
+ "https://adventofcode.com/2026/events": {
+  "first": "2026-12-06",
+  "last": "2026-12-06",
+  "sources": 1,
+  "prev": null
+ },
+ "https://crawlee.dev/js/docs/upgrading/upgrading-to-v4": {
+  "first": "2026-12-06",
+  "last": "2026-12-06",
+  "sources": 1,
+  "prev": null
+ },
+ "https://github.com/WebReflection/flatted": {
+  "first": "2026-12-06",
+  "last": "2026-12-06",
+  "sources": 1,
+  "prev": null
+ },
+ "https://github.com/joshmarinacci/node-pureimage/releases/tag/v0.5.0": {
+  "first": "2026-12-06",
+  "last": "2026-12-06",
+  "sources": 1,
+  "prev": null
+ },
+ "https://developer-api.foxit.com/developer-blogs/api-guides-tutorials/docparser-alternatives-developers-pdf-extraction": {
+  "first": "2026-12-06",
+  "last": "2026-12-06",
+  "sources": 1,
+  "prev": null
+ },
+ "https://hy.tencent.ai/research/hymath": {
+  "first": "2026-12-06",
+  "last": "2026-12-06",
+  "sources": 1,
+  "prev": null
+ },
+ "https://dogatekin.com/blog/zurich-cryptogram": {
+  "first": "2026-12-06",
+  "last": "2026-12-06",
+  "sources": 1,
+  "prev": null
+ },
+ "https://potluria.com/blog/local-models-are-good-enough-now": {
+  "first": "2026-12-06",
+  "last": "2026-12-06",
+  "sources": 1,
+  "prev": null
+ },
+ "https://blog.everstrike.io/mt-gox-repayment-timeline": {
+  "first": "2026-12-06",
+  "last": "2026-12-06",
+  "sources": 1,
+  "prev": null
+ },
+ "https://tldrdailynews.com/news/technology/technology/intel-confirms-unfixable-hyper-threading-flaw-in-alder-raptor-and-meteor-lake-cpus-blwieqih1m": {
+  "first": "2026-12-06",
+  "last": "2026-12-06",
+  "sources": 1,
+  "prev": null
+ },
+ "https://microsoft.ai/news/mai-transcribe-2-5": {
+  "first": "2026-12-06",
+  "last": "2026-12-06",
+  "sources": 1,
+  "prev": null
+ },
+ "https://ryelang.org/blog/posts/filter-map-reduce-of-error-handling": {
+  "first": "2026-12-06",
+  "last": "2026-12-06",
+  "sources": 1,
+  "prev": null
+ },
+ "https://notebookcheck.net/Intel-finds-Hyper-Threading-bug-affecting-multiple-Core-CPU-generations-but-has-no-fix-for-it.1468434.0.html": {
+  "first": "2026-12-06",
+  "last": "2026-12-06",
+  "sources": 1,
+  "prev": null
+ },
+ "https://klauria.tech/for-random-numbers-on-the-gpu-encrypt-a-counter": {
+  "first": "2026-12-06",
+  "last": "2026-12-06",
+  "sources": 1,
+  "prev": null
+ },
+ "https://discourse.nixos.org/t/100-of-bird-configuration-in-nix/81302": {
+  "first": "2026-12-06",
+  "last": "2026-12-06",
+  "sources": 1,
+  "prev": null
+ },
+ "https://youtube.com/watch?v=AVTuFuE55Pg": {
+  "first": "2026-12-06",
+  "last": "2026-12-06",
+  "sources": 1,
+  "prev": null
+ },
+ "https://carette.xyz/posts/intel_xe3_vs_apple_m2_bf16_gap": {
+  "first": "2026-12-06",
+  "last": "2026-12-06",
+  "sources": 1,
+  "prev": null
+ },
+ "https://github.com/jchiatt/react-chaos": {
+  "first": "2026-12-06",
+  "last": "2026-12-06",
+  "sources": 1,
+  "prev": null
+ },
+ "https://hyperelements.dev/": {
+  "first": "2026-12-06",
+  "last": "2026-12-06",
+  "sources": 1,
+  "prev": null
+ },
+ "https://reactblenderpanels.com/": {
+  "first": "2026-12-06",
+  "last": "2026-12-06",
+  "sources": 1,
+  "prev": null
+ },
+ "https://github.com/reduxjs/redux-toolkit/releases/tag/v2.16.0": {
+  "first": "2026-12-06",
+  "last": "2026-12-06",
+  "sources": 1,
+  "prev": null
+ },
+ "https://github.com/omgovich/react-colorful/releases/tag/v5.9.0": {
+  "first": "2026-12-06",
+  "last": "2026-12-06",
+  "sources": 1,
+  "prev": null
+ },
+ "https://developer-api.foxit.com/developer-blogs/api-guides-tutorials/embedded-signing-esign-api": {
+  "first": "2026-12-06",
+  "last": "2026-12-06",
+  "sources": 1,
+  "prev": null
+ },
+ "https://discourse.nixos.org/t/colmena-0-6-0-released/81681": {
+  "first": "2026-12-06",
+  "last": "2026-12-06",
+  "sources": 1,
+  "prev": null
+ },
+ "https://fastruby.io/blog/spotting-a-typosquat-in-your-gemfile-lock.html": {
+  "first": "2026-12-06",
+  "last": "2026-12-06",
+  "sources": 1,
+  "prev": null
+ },
+ "https://hanakai.org/blog/2026/11/27/help-us-test-hanami-3-1": {
+  "first": "2026-12-06",
+  "last": "2026-12-06",
+  "sources": 1,
+  "prev": null
+ },
+ "https://github.com/excid3/tenanting": {
+  "first": "2026-12-06",
+  "last": "2026-12-06",
+  "sources": 1,
+  "prev": null
+ },
+ "https://github.com/rubycdp/ferrum/releases/tag/v1.0.0": {
+  "first": "2026-12-06",
+  "last": "2026-12-06",
+  "sources": 1,
+  "prev": null
+ },
+ "https://github.com/bblimke/webmock/releases/tag/v4.0.0": {
+  "first": "2026-12-06",
+  "last": "2026-12-06",
+  "sources": 1,
+  "prev": null
+ },
+ "https://github.com/tj/terminal-table": {
+  "first": "2026-12-06",
+  "last": "2026-12-06",
+  "sources": 1,
+  "prev": null
+ },
+ "https://dreamstation.systems/personal/dkimdebian.html": {
+  "first": "2026-12-06",
+  "last": "2026-12-06",
+  "sources": 1,
+  "prev": null
  }
 }
