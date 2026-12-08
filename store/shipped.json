@@ -33547,9 +33547,9 @@
  },
  "https://incident.io/blog/the-side-quest-that-freed-10-of-our-database": {
   "first": "2026-12-03",
-  "last": "2026-12-03",
-  "sources": 1,
-  "prev": null
+  "last": "2026-12-08",
+  "sources": 2,
+  "prev": 1
  },
  "https://blog.cloudflare.com/varlock-joins-cloudflare": {
   "first": "2026-12-03",
@@ -34982,6 +34982,402 @@
  "https://dreamstation.systems/personal/dkimdebian.html": {
   "first": "2026-12-06",
   "last": "2026-12-06",
+  "sources": 1,
+  "prev": null
+ },
+ "https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html": {
+  "first": "2026-12-08",
+  "last": "2026-12-08",
+  "sources": 2,
+  "prev": null
+ },
+ "https://ncase.me/alexnot-paper/AlexNot2026.pdf": {
+  "first": "2026-12-08",
+  "last": "2026-12-08",
+  "sources": 1,
+  "prev": null
+ },
+ "https://blainehansen.me/post/llms-not-power-tools": {
+  "first": "2026-12-08",
+  "last": "2026-12-08",
+  "sources": 1,
+  "prev": null
+ },
+ "https://zmievsa.org/posts/the-bitter-lesson-ate-your-ai-factory": {
+  "first": "2026-12-08",
+  "last": "2026-12-08",
+  "sources": 1,
+  "prev": null
+ },
+ "https://infoq.com/podcasts/preventing-credential-leaks-agentic-runtimes": {
+  "first": "2026-12-08",
+  "last": "2026-12-08",
+  "sources": 1,
+  "prev": null
+ },
+ "https://infoq.com/news/2026/12/google-a2ui-1": {
+  "first": "2026-12-08",
+  "last": "2026-12-08",
+  "sources": 1,
+  "prev": null
+ },
+ "https://jack-clark.net/2026/12/07/import-ai-484-semi-autonomous-ai-research-googles-cell-llm-and-a-love-letter-for-an-ai": {
+  "first": "2026-12-08",
+  "last": "2026-12-08",
+  "sources": 1,
+  "prev": null
+ },
+ "https://infoq.com/news/2026/12/openai-chatgpt-llm-ad-stack": {
+  "first": "2026-12-08",
+  "last": "2026-12-08",
+  "sources": 1,
+  "prev": null
+ },
+ "https://twitter.com/game00dev/status/2129709935953076495": {
+  "first": "2026-12-08",
+  "last": "2026-12-08",
+  "sources": 1,
+  "prev": null
+ },
+ "https://reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06": {
+  "first": "2026-12-08",
+  "last": "2026-12-08",
+  "sources": 1,
+  "prev": null
+ },
+ "https://xogium.me/sans-ai-reads-fine-to-ai": {
+  "first": "2026-12-08",
+  "last": "2026-12-08",
+  "sources": 1,
+  "prev": null
+ },
+ "https://anil.recoil.org/notes/ai-prepping": {
+  "first": "2026-12-08",
+  "last": "2026-12-08",
+  "sources": 1,
+  "prev": null
+ },
+ "https://infoq.com/news/2026/12/aws-amplify-relaunch-postgres": {
+  "first": "2026-12-08",
+  "last": "2026-12-08",
+  "sources": 1,
+  "prev": null
+ },
+ "https://aws.amazon.com/about-aws/whats-new/2026/12/msk-express-deleterecords-api": {
+  "first": "2026-12-08",
+  "last": "2026-12-08",
+  "sources": 1,
+  "prev": null
+ },
+ "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-direct-connect-edged-columbus": {
+  "first": "2026-12-08",
+  "last": "2026-12-08",
+  "sources": 1,
+  "prev": null
+ },
+ "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-quick-introduces-usage-datasets-organization-wide-observability": {
+  "first": "2026-12-08",
+  "last": "2026-12-08",
+  "sources": 1,
+  "prev": null
+ },
+ "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-healthomics-run-parameters-by-reference": {
+  "first": "2026-12-08",
+  "last": "2026-12-08",
+  "sources": 1,
+  "prev": null
+ },
+ "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-healthomics-runtime-nextflow-configuration": {
+  "first": "2026-12-08",
+  "last": "2026-12-08",
+  "sources": 1,
+  "prev": null
+ },
+ "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-healthomics-custom-output-prefixes": {
+  "first": "2026-12-08",
+  "last": "2026-12-08",
+  "sources": 1,
+  "prev": null
+ },
+ "https://infoq.com/news/2026/12/datadog-pg-proxy": {
+  "first": "2026-12-08",
+  "last": "2026-12-08",
+  "sources": 1,
+  "prev": null
+ },
+ "https://hackernoon.com/the-last-human-release-of-sqlite": {
+  "first": "2026-12-08",
+  "last": "2026-12-08",
+  "sources": 1,
+  "prev": null
+ },
+ "https://planetscale.com/blog/why-you-shouldnt-do-app-level-sharding": {
+  "first": "2026-12-08",
+  "last": "2026-12-08",
+  "sources": 1,
+  "prev": null
+ },
+ "https://honeycomb.io/blog/outgrowing-lambda-functions-not-lambda": {
+  "first": "2026-12-08",
+  "last": "2026-12-08",
+  "sources": 1,
+  "prev": null
+ },
+ "https://docs.google.com/forms/d/e/1FAIpQLSeyscMRpMcXxkNoifpfFXkD4_uHdBSH1gX1qqEZVZujHu6ViA/viewform": {
+  "first": "2026-12-08",
+  "last": "2026-12-08",
+  "sources": 1,
+  "prev": null
+ },
+ "https://greatcircle.com/blog/2026/12/01/recognizing-incident-work": {
+  "first": "2026-12-08",
+  "last": "2026-12-08",
+  "sources": 1,
+  "prev": null
+ },
+ "https://hex.pm/blog/security-incident-follow-up": {
+  "first": "2026-12-08",
+  "last": "2026-12-08",
+  "sources": 1,
+  "prev": null
+ },
+ "https://antithesis.com/blog/2026/nightmare-mode": {
+  "first": "2026-12-08",
+  "last": "2026-12-08",
+  "sources": 1,
+  "prev": null
+ },
+ "https://jamsscheduler.com/incident-management/migrations/opsgenie": {
+  "first": "2026-12-08",
+  "last": "2026-12-08",
+  "sources": 1,
+  "prev": null
+ },
+ "https://netflixtechblog.com/to-catch-an-uplift-measuring-the-impact-of-ads-on-netflix": {
+  "first": "2026-12-08",
+  "last": "2026-12-08",
+  "sources": 1,
+  "prev": null
+ },
+ "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost": {
+  "first": "2026-12-08",
+  "last": "2026-12-08",
+  "sources": 1,
+  "prev": null
+ },
+ "https://forester-notes.org/K9UX": {
+  "first": "2026-12-08",
+  "last": "2026-12-08",
+  "sources": 1,
+  "prev": null
+ },
+ "https://infoq.com/news/2026/12/chrome-154-iframe": {
+  "first": "2026-12-08",
+  "last": "2026-12-08",
+  "sources": 1,
+  "prev": null
+ },
+ "https://wasmdroid.dev/": {
+  "first": "2026-12-08",
+  "last": "2026-12-08",
+  "sources": 1,
+  "prev": null
+ },
+ "https://developer-api.foxit.com/developer-blogs/api-guides-tutorials/dropbox-sign-alternatives": {
+  "first": "2026-12-08",
+  "last": "2026-12-08",
+  "sources": 1,
+  "prev": null
+ },
+ "https://marmot.gaurav.zip/": {
+  "first": "2026-12-08",
+  "last": "2026-12-08",
+  "sources": 1,
+  "prev": null
+ },
+ "https://developer-api.foxit.com/developer-blogs/api-guides-tutorials/best-pdf-to-word-apis": {
+  "first": "2026-12-08",
+  "last": "2026-12-08",
+  "sources": 1,
+  "prev": null
+ },
+ "https://blog.jetbrains.com/blog/2026/12/01/jetbrains-at-26-our-priorities": {
+  "first": "2026-12-08",
+  "last": "2026-12-08",
+  "sources": 1,
+  "prev": null
+ },
+ "https://blog.jetbrains.com/blog/2026/11/30/jetbrains-subscription-prices-will-increase-on-february-1-2027": {
+  "first": "2026-12-08",
+  "last": "2026-12-08",
+  "sources": 1,
+  "prev": null
+ },
+ "https://infoq.com/news/2026/12/java-news-roundup-nov30-2026": {
+  "first": "2026-12-08",
+  "last": "2026-12-08",
+  "sources": 1,
+  "prev": null
+ },
+ "https://spring.io/blog/2026/12/08/this-week-in-spring-december-8th-2026": {
+  "first": "2026-12-08",
+  "last": "2026-12-08",
+  "sources": 1,
+  "prev": null
+ },
+ "https://spring.io/blog/2026/12/07/spring-office-hours-podcast-S5E32": {
+  "first": "2026-12-08",
+  "last": "2026-12-08",
+  "sources": 1,
+  "prev": null
+ },
+ "https://int08h.com/post/how-cooked-are-your-keys": {
+  "first": "2026-12-08",
+  "last": "2026-12-08",
+  "sources": 2,
+  "prev": null
+ },
+ "https://openwall.com/lists/oss-security/2026/12/07/3": {
+  "first": "2026-12-08",
+  "last": "2026-12-08",
+  "sources": 1,
+  "prev": null
+ },
+ "https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets": {
+  "first": "2026-12-08",
+  "last": "2026-12-08",
+  "sources": 1,
+  "prev": null
+ },
+ "https://infoq.com/news/2026/12/jep-546-jdk-28": {
+  "first": "2026-12-08",
+  "last": "2026-12-08",
+  "sources": 1,
+  "prev": null
+ },
+ "https://cohere.com/blog/transcribe-2": {
+  "first": "2026-12-08",
+  "last": "2026-12-08",
+  "sources": 1,
+  "prev": null
+ },
+ "https://materia-ui.com/": {
+  "first": "2026-12-08",
+  "last": "2026-12-08",
+  "sources": 1,
+  "prev": null
+ },
+ "https://obdev.at/products/littlesnitch/index.html": {
+  "first": "2026-12-08",
+  "last": "2026-12-08",
+  "sources": 1,
+  "prev": null
+ },
+ "https://arxiv.org/abs/2612.07426": {
+  "first": "2026-12-08",
+  "last": "2026-12-08",
+  "sources": 1,
+  "prev": null
+ },
+ "https://blog.yossarian.net/2026/12/07/github-needs-collective-moderation-primitives": {
+  "first": "2026-12-08",
+  "last": "2026-12-08",
+  "sources": 1,
+  "prev": null
+ },
+ "https://infoq.com/news/2026/12/reporting-bugs-impact": {
+  "first": "2026-12-08",
+  "last": "2026-12-08",
+  "sources": 1,
+  "prev": null
+ },
+ "https://fig.blue/posts/they-are-vibecoding-in-the-field": {
+  "first": "2026-12-08",
+  "last": "2026-12-08",
+  "sources": 1,
+  "prev": null
+ },
+ "https://patternsinfp.wordpress.com/2026/11/29/more-progress-on-the-book": {
+  "first": "2026-12-08",
+  "last": "2026-12-08",
+  "sources": 1,
+  "prev": null
+ },
+ "https://arktype.io/docs/blog/3.0": {
+  "first": "2026-12-08",
+  "last": "2026-12-08",
+  "sources": 1,
+  "prev": null
+ },
+ "https://github.com/FreeCAD/FreeCAD/releases/tag/26.3": {
+  "first": "2026-12-08",
+  "last": "2026-12-08",
+  "sources": 1,
+  "prev": null
+ },
+ "https://randomerrata.com/articles/2026/strata": {
+  "first": "2026-12-08",
+  "last": "2026-12-08",
+  "sources": 1,
+  "prev": null
+ },
+ "https://developer-api.foxit.com/developer-blogs/api-guides-tutorials/docmosis-alternatives": {
+  "first": "2026-12-08",
+  "last": "2026-12-08",
+  "sources": 1,
+  "prev": null
+ },
+ "https://dial9-rs.github.io/blog/allocator-contention-in-a-tokio-service": {
+  "first": "2026-12-08",
+  "last": "2026-12-08",
+  "sources": 1,
+  "prev": null
+ },
+ "https://edvong.com/stop-generic-type-explosion": {
+  "first": "2026-12-08",
+  "last": "2026-12-08",
+  "sources": 1,
+  "prev": null
+ },
+ "https://rodrigodd.github.io/2026/12/05/rust-embedded-from-scratch.html": {
+  "first": "2026-12-08",
+  "last": "2026-12-08",
+  "sources": 1,
+  "prev": null
+ },
+ "https://mrbruh.com/zoom": {
+  "first": "2026-12-08",
+  "last": "2026-12-08",
+  "sources": 1,
+  "prev": null
+ },
+ "https://teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017": {
+  "first": "2026-12-08",
+  "last": "2026-12-08",
+  "sources": 1,
+  "prev": null
+ },
+ "https://simonkoeck.com/writeups/google-formbox-django-template-rce": {
+  "first": "2026-12-08",
+  "last": "2026-12-08",
+  "sources": 1,
+  "prev": null
+ },
+ "https://news.ycombinator.com/item?id=50795410": {
+  "first": "2026-12-08",
+  "last": "2026-12-08",
+  "sources": 1,
+  "prev": null
+ },
+ "https://agus.red/writeups/tcp-port-hijack": {
+  "first": "2026-12-08",
+  "last": "2026-12-08",
+  "sources": 1,
+  "prev": null
+ },
+ "https://kerkour.com/rust-fast-cryptography": {
+  "first": "2026-12-08",
+  "last": "2026-12-08",
   "sources": 1,
   "prev": null
  }
