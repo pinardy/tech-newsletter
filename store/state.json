@@ -1,51 +1,51 @@
 {
  "javascriptweekly": {
-  "last_polled": "2026-12-08T02:51:46+00:00",
+  "last_polled": "2026-12-09T04:02:56+00:00",
   "etag": null,
   "last_modified": null
  },
  "nodeweekly": {
-  "last_polled": "2026-12-08T02:51:46+00:00",
+  "last_polled": "2026-12-09T04:02:56+00:00",
   "etag": null,
   "last_modified": null
  },
  "reactstatus": {
-  "last_polled": "2026-12-08T02:51:46+00:00",
+  "last_polled": "2026-12-09T04:02:56+00:00",
   "etag": null,
   "last_modified": null
  },
  "frontendfocus": {
-  "last_polled": "2026-12-08T02:51:46+00:00",
+  "last_polled": "2026-12-09T04:02:56+00:00",
   "etag": null,
   "last_modified": null
  },
  "golangweekly": {
-  "last_polled": "2026-12-08T02:51:46+00:00",
+  "last_polled": "2026-12-09T04:02:56+00:00",
   "etag": null,
   "last_modified": null
  },
  "postgresweekly": {
-  "last_polled": "2026-12-08T02:51:46+00:00",
+  "last_polled": "2026-12-09T04:02:56+00:00",
   "etag": null,
   "last_modified": null
  },
  "dbweekly": {
-  "last_polled": "2026-12-08T02:51:46+00:00",
+  "last_polled": "2026-12-09T04:02:56+00:00",
   "etag": null,
   "last_modified": null
  },
  "rubyweekly": {
-  "last_polled": "2026-12-08T02:51:46+00:00",
+  "last_polled": "2026-12-09T04:02:56+00:00",
   "etag": null,
   "last_modified": null
  },
  "sreweekly": {
-  "last_polled": "2026-12-08T02:51:46+00:00",
+  "last_polled": "2026-12-09T04:02:56+00:00",
   "etag": "\"135fbd95b869634143c74d7c5414489a-gzip\"",
   "last_modified": "Mon, 07 Dec 2026 04:58:34 GMT"
  },
  "importai": {
-  "last_polled": "2026-12-08T02:51:46+00:00",
+  "last_polled": "2026-12-09T04:02:56+00:00",
   "etag": "W/\"8f8267fd70fb8c119b14f4c6ea8c0851\"",
   "last_modified": "Mon, 07 Dec 2026 14:02:45 GMT"
  },
@@ -75,57 +75,57 @@
   "last_modified": "Fri, 04 Dec 2026 09:11:05 GMT"
  },
  "cloudflare": {
-  "last_polled": "2026-12-08T02:51:46+00:00",
+  "last_polled": "2026-12-09T04:02:56+00:00",
   "etag": null,
   "last_modified": null
  },
  "netflix": {
-  "last_polled": "2026-12-08T02:51:46+00:00",
+  "last_polled": "2026-12-09T04:02:56+00:00",
   "etag": null,
   "last_modified": null
  },
  "stripe": {
-  "last_polled": "2026-12-08T02:51:46+00:00",
+  "last_polled": "2026-12-09T04:02:56+00:00",
   "etag": null,
   "last_modified": null
  },
  "grab": {
-  "last_polled": "2026-12-08T02:51:46+00:00",
-  "etag": "W/\"6b1257be-32cba\"",
-  "last_modified": "Fri, 04 Dec 2026 06:03:42 GMT"
+  "last_polled": "2026-12-09T04:02:56+00:00",
+  "etag": "W/\"6b1257bd-32cba\"",
+  "last_modified": "Fri, 04 Dec 2026 06:03:41 GMT"
  },
  "githubblog": {
-  "last_polled": "2026-12-08T02:51:46+00:00",
+  "last_polled": "2026-12-09T04:02:56+00:00",
   "etag": null,
   "last_modified": null
  },
  "goblog": {
-  "last_polled": "2026-12-08T02:51:46+00:00",
+  "last_polled": "2026-12-09T04:02:56+00:00",
   "etag": null,
   "last_modified": null
  },
  "rustblog": {
-  "last_polled": "2026-12-08T02:51:46+00:00",
+  "last_polled": "2026-12-09T04:02:56+00:00",
   "etag": "W/\"6b156b61-28625\"",
   "last_modified": "Sun, 06 Dec 2026 14:04:17 GMT"
  },
  "springblog": {
-  "last_polled": "2026-12-08T02:51:46+00:00",
-  "etag": "\"68da01530546481dcc01294960237111\"",
+  "last_polled": "2026-12-09T04:02:56+00:00",
+  "etag": "\"65df9674934d1719cd3514871699befc\"",
   "last_modified": null
  },
  "kubernetesblog": {
-  "last_polled": "2026-12-08T02:51:46+00:00",
-  "etag": "W/\"ed61ee1510685cb8e0309a713603169b-ssl\"",
+  "last_polled": "2026-12-09T04:02:56+00:00",
+  "etag": "W/\"811fa55942bab32d034461ea66c0e1aa-ssl\"",
   "last_modified": null
  },
  "hashicorp": {
-  "last_polled": "2026-12-08T02:51:46+00:00",
-  "etag": "W/\"11fd49cc2a15f679c6df4f2352c015d0\"",
-  "last_modified": "Wed, 25 Nov 2026 16:52:11 GMT"
+  "last_polled": "2026-12-09T04:02:56+00:00",
+  "etag": "W/\"f522ff5f5bc9c2d5d3fd224b5d730a26\"",
+  "last_modified": "Tue, 08 Dec 2026 22:07:02 GMT"
  },
  "springbootreleases": {
-  "last_polled": "2026-12-08T02:51:46+00:00",
+  "last_polled": "2026-12-09T04:02:56+00:00",
   "etag": "W/\"2288a0088c02b696050d54da522602bb\"",
   "last_modified": null
  },
