@@ -1,10 +1,4 @@
 {
- "https://malisper.me/how-we-made-postgres-hundreds-of-times-faster-the-query-engine": {
-  "first": "2026-08-10",
-  "last": "2026-08-13",
-  "sources": 2,
-  "prev": 1
- },
  "https://healeycodes.com/adding-defer-to-the-typescript-compiler": {
   "first": "2026-08-10",
   "last": "2026-10-10",
@@ -53,377 +47,17 @@
   "sources": 2,
   "prev": 1
  },
- "https://infoq.com/news/2026/08/claude-sandox-breach": {
-  "first": "2026-08-13",
-  "last": "2026-08-13",
-  "sources": 1,
-  "prev": null
- },
- "https://knownagents.com/insights": {
-  "first": "2026-08-13",
-  "last": "2026-08-13",
-  "sources": 1,
-  "prev": null
- },
- "https://openai.com/index/improving-gpt-5-6-sol-in-chatgpt": {
-  "first": "2026-08-13",
-  "last": "2026-08-13",
-  "sources": 1,
-  "prev": null
- },
- "https://openrouter.ai/deepseek/deepseek-v4-pro-0813": {
-  "first": "2026-08-13",
-  "last": "2026-08-13",
-  "sources": 1,
-  "prev": null
- },
- "https://blog.sydorets.com/en/posts/almost-no-skill-required-to-cook-a-steak": {
-  "first": "2026-08-13",
-  "last": "2026-08-13",
-  "sources": 1,
-  "prev": null
- },
- "https://infoq.com/news/2026/08/AI-disrupts-engineering-progress": {
-  "first": "2026-08-13",
-  "last": "2026-08-13",
-  "sources": 1,
-  "prev": null
- },
- "https://infoq.com/news/2026/08/spotify-data-lake-point-queries": {
-  "first": "2026-08-13",
-  "last": "2026-08-13",
-  "sources": 1,
-  "prev": null
- },
- "https://aws.amazon.com/about-aws/whats-new/2026/08/aws-iam-role-manager": {
-  "first": "2026-08-13",
-  "last": "2026-08-13",
-  "sources": 1,
-  "prev": null
- },
- "https://aws.amazon.com/about-aws/whats-new/2026/08/amazon-eks-control-plane-configuration-parameters": {
-  "first": "2026-08-13",
-  "last": "2026-08-13",
-  "sources": 1,
-  "prev": null
- },
- "https://aws.amazon.com/about-aws/whats-new/2026/08/aws-global-view-map-view": {
-  "first": "2026-08-13",
-  "last": "2026-08-13",
-  "sources": 1,
-  "prev": null
- },
- "https://aws.amazon.com/whats-new/2026/08/amazon-quick-deny-by-default-permissions": {
-  "first": "2026-08-13",
-  "last": "2026-08-13",
-  "sources": 1,
-  "prev": null
- },
- "https://aws.amazon.com/whats-new/2026/08/amazon-quick-dlp-purview": {
-  "first": "2026-08-13",
-  "last": "2026-08-13",
-  "sources": 1,
-  "prev": null
- },
- "https://aws.amazon.com/about-aws/whats-new/2026/08/amazon-connect-agent-callbacks": {
-  "first": "2026-08-13",
-  "last": "2026-08-13",
-  "sources": 1,
-  "prev": null
- },
- "https://reddit.com/r/programming/comments/1vmrnni/nodejs_creator_liberates_durable_objects_from": {
-  "first": "2026-08-13",
-  "last": "2026-08-13",
-  "sources": 1,
-  "prev": null
- },
- "https://tailscale.com/blog/sqlite-wal-reset-bug": {
-  "first": "2026-08-13",
-  "last": "2026-08-13",
-  "sources": 2,
-  "prev": null
- },
- "https://reddit.com/r/programming/comments/1vmglvj/how_tailscale_helped_discover_a_16_year_old": {
-  "first": "2026-08-13",
-  "last": "2026-08-13",
-  "sources": 1,
-  "prev": null
- },
- "https://youtube.com/watch?v=ZSKLA81tBis": {
-  "first": "2026-08-13",
-  "last": "2026-08-13",
-  "sources": 1,
-  "prev": null
- },
- "https://theartofpostgresql.com/postgresql-sql-formatter": {
-  "first": "2026-08-13",
-  "last": "2026-08-13",
-  "sources": 1,
-  "prev": null
- },
- "https://reddit.com/r/programming/comments/1vlm2vs/the_dangers_of_postgres_subtransactions": {
-  "first": "2026-08-13",
-  "last": "2026-08-13",
-  "sources": 2,
-  "prev": null
- },
- "https://planetscale.com/blog/the-dangers-of-postgres-subtransactions": {
-  "first": "2026-08-13",
-  "last": "2026-08-13",
-  "sources": 2,
-  "prev": null
- },
- "https://brandur.org/fragments/postgres-without-pgbouncer": {
-  "first": "2026-08-13",
-  "last": "2026-08-13",
-  "sources": 1,
-  "prev": null
- },
- "https://paradedb.com/cloud": {
-  "first": "2026-08-13",
-  "last": "2026-08-13",
-  "sources": 1,
-  "prev": null
- },
- "https://tapoueh.org/blog/2026/08/introducing-sqlfmt-an-sql-gofmt-style-formatter": {
-  "first": "2026-08-13",
-  "last": "2026-08-13",
-  "sources": 1,
-  "prev": null
- },
- "https://theartofpostgresql.com/": {
-  "first": "2026-08-13",
-  "last": "2026-08-13",
-  "sources": 1,
-  "prev": null
- },
- "https://postgresql.org/docs/release": {
-  "first": "2026-08-13",
-  "last": "2026-08-13",
-  "sources": 1,
-  "prev": null
- },
- "https://reddit.com/r/programming/comments/1vn9bgm/applicationdriven_infrastructure_deployment_kief": {
-  "first": "2026-08-13",
-  "last": "2026-08-13",
-  "sources": 1,
-  "prev": null
- },
- "https://phunky.cafe/my-homelab-got-hacked": {
-  "first": "2026-08-13",
-  "last": "2026-08-13",
-  "sources": 1,
-  "prev": null
- },
- "https://github.blog/open-source/maintainers/your-contributors-are-ai-first-now-is-your-project": {
-  "first": "2026-08-13",
-  "last": "2026-08-13",
-  "sources": 1,
-  "prev": null
- },
- "https://github.blog/ai-and-ml/github-copilot/write-your-first-prompt-with-the-github-copilot-app": {
-  "first": "2026-08-13",
-  "last": "2026-08-13",
-  "sources": 1,
-  "prev": null
- },
- "https://github.blog/news-insights/company-news/github-availability-report-july-2026": {
-  "first": "2026-08-13",
-  "last": "2026-08-13",
-  "sources": 1,
-  "prev": null
- },
- "https://infoq.com/presentations/migration-mobile-application": {
-  "first": "2026-08-13",
-  "last": "2026-08-13",
-  "sources": 1,
-  "prev": null
- },
- "https://infoq.com/news/2026/08/astro-7-release-speed": {
-  "first": "2026-08-13",
-  "last": "2026-08-13",
-  "sources": 1,
-  "prev": null
- },
- "https://en.andros.dev/blog/ef4968f5/html-over-websockets-real-time-spas-with-barely-any-javascript": {
-  "first": "2026-08-13",
-  "last": "2026-08-13",
-  "sources": 2,
-  "prev": null
- },
  "https://reddit.com/r/programming/comments/1vn7p6q/beyond_wasi_running_any_rust_application_in_the": {
   "first": "2026-08-13",
   "last": "2026-08-18",
   "sources": 2,
   "prev": 1
  },
- "https://guillaumetech.github.io/posts/jpg-scaling-chrome": {
-  "first": "2026-08-13",
-  "last": "2026-08-13",
-  "sources": 3,
-  "prev": null
- },
- "https://master.dev/blog/typographic-css-tricks": {
-  "first": "2026-08-13",
-  "last": "2026-08-13",
-  "sources": 1,
-  "prev": null
- },
- "https://youtube.com/watch?v=uOtxiH3QiPg": {
-  "first": "2026-08-13",
-  "last": "2026-08-13",
-  "sources": 1,
-  "prev": null
- },
- "https://web.dev/blog/baseline-alerts": {
-  "first": "2026-08-13",
-  "last": "2026-08-13",
-  "sources": 1,
-  "prev": null
- },
- "https://patronview.com/news/99-percent-of-my-website-traffic-is-bots": {
-  "first": "2026-08-13",
-  "last": "2026-08-13",
-  "sources": 1,
-  "prev": null
- },
- "https://blog.cloudflare.com/astro-issue-triage": {
-  "first": "2026-08-13",
-  "last": "2026-08-13",
-  "sources": 1,
-  "prev": null
- },
- "https://github.com/preactjs/preact/releases/tag/11.0.0-rc.0": {
-  "first": "2026-08-13",
-  "last": "2026-08-13",
-  "sources": 1,
-  "prev": null
- },
- "https://github.com/denoland/deno/pull/36194": {
-  "first": "2026-08-13",
-  "last": "2026-08-13",
-  "sources": 1,
-  "prev": null
- },
- "https://smashingmagazine.com/2026/08/how-baseline-can-help-ship-less-javascript": {
-  "first": "2026-08-13",
-  "last": "2026-08-13",
-  "sources": 1,
-  "prev": null
- },
- "https://jsdelivr.com/blog/making-more-npm-packages-work-with-jsdelivr-esm": {
-  "first": "2026-08-13",
-  "last": "2026-08-13",
-  "sources": 1,
-  "prev": null
- },
- "https://remysharp.com/2026/08/05/progressive-enhancement-inside-of-javascript": {
-  "first": "2026-08-13",
-  "last": "2026-08-13",
-  "sources": 1,
-  "prev": null
- },
- "https://reddit.com/r/programming/comments/1vmnuu2/preparing_for_change_safe_switching_over_sealed": {
-  "first": "2026-08-13",
-  "last": "2026-08-13",
-  "sources": 1,
-  "prev": null
- },
- "https://spring.io/blog/2026/08/11/this-week-in-spring-august-11-2026": {
-  "first": "2026-08-13",
-  "last": "2026-08-13",
-  "sources": 1,
-  "prev": null
- },
- "https://artificialanalysis.ai/articles/grok-4-6-benchmarks-and-analysis": {
-  "first": "2026-08-13",
-  "last": "2026-08-13",
-  "sources": 1,
-  "prev": null
- },
- "https://huggingface.co/Qwen/Qwen3.8-2.4T-A95B": {
-  "first": "2026-08-13",
-  "last": "2026-08-13",
-  "sources": 1,
-  "prev": null
- },
- "https://openai.com/codex": {
-  "first": "2026-08-13",
-  "last": "2026-08-13",
-  "sources": 1,
-  "prev": null
- },
- "https://sebsite.pw/w/20260801-pythonconstants.html": {
-  "first": "2026-08-13",
-  "last": "2026-08-13",
-  "sources": 1,
-  "prev": null
- },
- "https://funcall.blogspot.com/2026/08/why-vibe-code-in-lisp.html": {
-  "first": "2026-08-13",
-  "last": "2026-08-13",
-  "sources": 1,
-  "prev": null
- },
- "https://flutter.dev/blog/whats-new-in-flutter-3-47": {
-  "first": "2026-08-13",
-  "last": "2026-08-13",
-  "sources": 1,
-  "prev": null
- },
- "https://zed.dev/blog/introducing-delta": {
-  "first": "2026-08-13",
-  "last": "2026-08-13",
-  "sources": 1,
-  "prev": null
- },
- "https://ptgamr.substack.com/p/a-pi-setup-with-permission-sandbox": {
-  "first": "2026-08-13",
-  "last": "2026-08-13",
-  "sources": 1,
-  "prev": null
- },
- "https://stallman.org/articles/on-hacking.html": {
-  "first": "2026-08-13",
-  "last": "2026-08-13",
-  "sources": 1,
-  "prev": null
- },
- "https://nibblestew.blogspot.com/2026/08/digitizing-super-8-film-yourself.html": {
-  "first": "2026-08-13",
-  "last": "2026-08-13",
-  "sources": 1,
-  "prev": null
- },
- "https://andrewpwheeler.com/2026/08/12/license-plate-reader-searches-should-require-a-warrant": {
-  "first": "2026-08-13",
-  "last": "2026-08-13",
-  "sources": 1,
-  "prev": null
- },
- "https://tradersunion.com/news/central-banks/show/2973571-deutsche-bank-becomes": {
-  "first": "2026-08-13",
-  "last": "2026-08-13",
-  "sources": 1,
-  "prev": null
- },
  "https://reddit.com/r/programming/comments/1vn7t7t/a_preview_of_roc_010_by_richard_feldman": {
   "first": "2026-08-13",
   "last": "2026-08-18",
   "sources": 2,
   "prev": 1
- },
- "https://reddit.com/r/programming/comments/1vkirhv/tailcall_interpreters_in_rust": {
-  "first": "2026-08-13",
-  "last": "2026-08-13",
-  "sources": 2,
-  "prev": null
- },
- "https://lordgoati.us/blog/tail-call": {
-  "first": "2026-08-13",
-  "last": "2026-08-13",
-  "sources": 2,
-  "prev": null
  },
  "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-3-7-flash": {
   "first": "2026-08-14",
@@ -33565,9 +33199,9 @@
  },
  "https://materia-ui.com/": {
   "first": "2026-12-08",
-  "last": "2026-12-08",
-  "sources": 1,
-  "prev": null
+  "last": "2026-12-12",
+  "sources": 2,
+  "prev": 1
  },
  "https://obdev.at/products/littlesnitch/index.html": {
   "first": "2026-12-08",
@@ -33787,9 +33421,9 @@
  },
  "https://honeycomb.io/blog/incident-report-ingestion-outage": {
   "first": "2026-12-08",
-  "last": "2026-12-08",
-  "sources": 1,
-  "prev": null
+  "last": "2026-12-12",
+  "sources": 2,
+  "prev": 1
  },
  "https://infoq.com/news/2026/12/cellgemma-google-deepmind": {
   "first": "2026-12-08",
@@ -34057,9 +33691,9 @@
  },
  "https://devblogs.microsoft.com/typescript/announcing-typescript-7-1-rc": {
   "first": "2026-12-10",
-  "last": "2026-12-11",
-  "sources": 2,
-  "prev": 1
+  "last": "2026-12-12",
+  "sources": 3,
+  "prev": 2
  },
  "https://github.com/eslint/eslint/discussions/21626": {
   "first": "2026-12-10",
@@ -34411,9 +34045,9 @@
  },
  "https://laravel.com/cloud": {
   "first": "2026-12-11",
-  "last": "2026-12-11",
-  "sources": 3,
-  "prev": null
+  "last": "2026-12-12",
+  "sources": 6,
+  "prev": 3
  },
  "https://addons.mozilla.org/en-US/firefox/addon/certchecker": {
   "first": "2026-12-11",
@@ -34501,9 +34135,9 @@
  },
  "https://eaton-works.com/2026/12/10/god-mode-at-the-border": {
   "first": "2026-12-11",
-  "last": "2026-12-11",
-  "sources": 1,
-  "prev": null
+  "last": "2026-12-12",
+  "sources": 2,
+  "prev": 1
  },
  "https://nickalexander.org/attention-really-is-all-you-need.html": {
   "first": "2026-12-11",
@@ -34574,6 +34208,438 @@
  "https://spaf.cerias.purdue.edu/pers/Spafford-DontBlameTheAuditor-preprint.pdf": {
   "first": "2026-12-11",
   "last": "2026-12-11",
+  "sources": 1,
+  "prev": null
+ },
+ "https://arxiv.org/abs/2509.24372": {
+  "first": "2026-12-12",
+  "last": "2026-12-12",
+  "sources": 2,
+  "prev": null
+ },
+ "https://openai.com/index/introducing-gpt-6-3-astra": {
+  "first": "2026-12-12",
+  "last": "2026-12-12",
+  "sources": 1,
+  "prev": null
+ },
+ "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants": {
+  "first": "2026-12-12",
+  "last": "2026-12-12",
+  "sources": 1,
+  "prev": null
+ },
+ "https://twitter.com/jcenters/status/2131159012800626885": {
+  "first": "2026-12-12",
+  "last": "2026-12-12",
+  "sources": 1,
+  "prev": null
+ },
+ "https://openface.co/": {
+  "first": "2026-12-12",
+  "last": "2026-12-12",
+  "sources": 1,
+  "prev": null
+ },
+ "https://infoq.com/news/2026/12/gitlab-19-6-ai-governance": {
+  "first": "2026-12-12",
+  "last": "2026-12-12",
+  "sources": 1,
+  "prev": null
+ },
+ "https://infoq.com/articles/architecture-as-code-finos-calm": {
+  "first": "2026-12-12",
+  "last": "2026-12-12",
+  "sources": 1,
+  "prev": null
+ },
+ "https://news.ycombinator.com/item?id=50854831": {
+  "first": "2026-12-12",
+  "last": "2026-12-12",
+  "sources": 1,
+  "prev": null
+ },
+ "https://aws.amazon.com/about-aws/whats-new/2026/12/openai-gpt-6-3-astra-on-amazon-bedrock": {
+  "first": "2026-12-12",
+  "last": "2026-12-12",
+  "sources": 1,
+  "prev": null
+ },
+ "https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-dsql-cloudformation-cdc-streams": {
+  "first": "2026-12-12",
+  "last": "2026-12-12",
+  "sources": 1,
+  "prev": null
+ },
+ "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-rds-additional-storage-volumes-cross-region-automated-backup": {
+  "first": "2026-12-12",
+  "last": "2026-12-12",
+  "sources": 1,
+  "prev": null
+ },
+ "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-s3-vectors-server-access-logging": {
+  "first": "2026-12-12",
+  "last": "2026-12-12",
+  "sources": 1,
+  "prev": null
+ },
+ "https://aws.amazon.com/about-aws/whats-new/2026/12/nlb-supports-quic-cid-encryption": {
+  "first": "2026-12-12",
+  "last": "2026-12-12",
+  "sources": 1,
+  "prev": null
+ },
+ "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-sign-in-vpc-govcloud-us": {
+  "first": "2026-12-12",
+  "last": "2026-12-12",
+  "sources": 1,
+  "prev": null
+ },
+ "https://builder.aws.com/content/3MISi36HkFzQjTRWcLL8kPvDAOf/introducing-database-branching-for-amazon-aurora-postgresql": {
+  "first": "2026-12-12",
+  "last": "2026-12-12",
+  "sources": 1,
+  "prev": null
+ },
+ "https://pgcraftsman.io/posts/postgres-connection-strategy": {
+  "first": "2026-12-12",
+  "last": "2026-12-12",
+  "sources": 1,
+  "prev": null
+ },
+ "https://visualeaf.com/advent-of-postgres": {
+  "first": "2026-12-12",
+  "last": "2026-12-12",
+  "sources": 1,
+  "prev": null
+ },
+ "https://theconsensus.dev/p/2026/11/29/who-contributed-to-postgres-19.html": {
+  "first": "2026-12-12",
+  "last": "2026-12-12",
+  "sources": 1,
+  "prev": null
+ },
+ "https://rhaas.dev/projects/contributions": {
+  "first": "2026-12-12",
+  "last": "2026-12-12",
+  "sources": 1,
+  "prev": null
+ },
+ "https://percona.community/blog/2026/12/03/the-day-postgresql-stood-still": {
+  "first": "2026-12-12",
+  "last": "2026-12-12",
+  "sources": 1,
+  "prev": null
+ },
+ "https://wyounas.github.io/2026/10/26/finding-bugs-in-duckdb-with-property-based-testing": {
+  "first": "2026-12-12",
+  "last": "2026-12-12",
+  "sources": 1,
+  "prev": null
+ },
+ "https://twitter.com/GergelyOrosz/status/2131474363119800642": {
+  "first": "2026-12-12",
+  "last": "2026-12-12",
+  "sources": 1,
+  "prev": null
+ },
+ "https://grafana.com/press/2026/12/10/grafana-labs-introduces-specialized-open-weight-and-decision-models": {
+  "first": "2026-12-12",
+  "last": "2026-12-12",
+  "sources": 1,
+  "prev": null
+ },
+ "https://infoq.com/news/2026/12/quarkus-4-0": {
+  "first": "2026-12-12",
+  "last": "2026-12-12",
+  "sources": 1,
+  "prev": null
+ },
+ "https://netflixtechblog.com/inference-in-netflixs-model-serving-from-classical-ml-to-llms": {
+  "first": "2026-12-12",
+  "last": "2026-12-12",
+  "sources": 1,
+  "prev": null
+ },
+ "https://blog.cloudflare.com/open-sourcing-infire": {
+  "first": "2026-12-12",
+  "last": "2026-12-12",
+  "sources": 1,
+  "prev": null
+ },
+ "https://infoq.com/presentations/async-rust-polars": {
+  "first": "2026-12-12",
+  "last": "2026-12-12",
+  "sources": 1,
+  "prev": null
+ },
+ "https://blog.cloudflare.com/pq-your-domain": {
+  "first": "2026-12-12",
+  "last": "2026-12-12",
+  "sources": 1,
+  "prev": null
+ },
+ "https://blog.github.com/security/update-on-the-may-2026-github-security-incident": {
+  "first": "2026-12-12",
+  "last": "2026-12-12",
+  "sources": 1,
+  "prev": null
+ },
+ "https://stripe.com/blog/launch-and-grow-your-business-faster-with-stripe-in-claude-duet": {
+  "first": "2026-12-12",
+  "last": "2026-12-12",
+  "sources": 1,
+  "prev": null
+ },
+ "https://stripe.com/blog/inside-the-100-fastest-growing-ai-companies-on-stripe-insights-from-our-data": {
+  "first": "2026-12-12",
+  "last": "2026-12-12",
+  "sources": 1,
+  "prev": null
+ },
+ "https://developer.mozilla.org/en-US/docs/Mozilla/Firefox/Releases/162": {
+  "first": "2026-12-12",
+  "last": "2026-12-12",
+  "sources": 1,
+  "prev": null
+ },
+ "https://developer.mozilla.org/en-US/docs/Web/API/CSS_Typed_OM_API": {
+  "first": "2026-12-12",
+  "last": "2026-12-12",
+  "sources": 1,
+  "prev": null
+ },
+ "https://htmhell.dev/adventcalendar/2026/8": {
+  "first": "2026-12-12",
+  "last": "2026-12-12",
+  "sources": 1,
+  "prev": null
+ },
+ "https://infrequently.org/2026/12/contemporary-web-architecture-guidance": {
+  "first": "2026-12-12",
+  "last": "2026-12-12",
+  "sources": 1,
+  "prev": null
+ },
+ "https://rachelandrew.co.uk/archives/2026/12/03/leaving-google": {
+  "first": "2026-12-12",
+  "last": "2026-12-12",
+  "sources": 1,
+  "prev": null
+ },
+ "https://github.com/charmbracelet/crush/releases/tag/v1.0.0": {
+  "first": "2026-12-12",
+  "last": "2026-12-12",
+  "sources": 2,
+  "prev": null
+ },
+ "https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI": {
+  "first": "2026-12-12",
+  "last": "2026-12-12",
+  "sources": 1,
+  "prev": null
+ },
+ "https://github.com/golang/go/issues/83472": {
+  "first": "2026-12-12",
+  "last": "2026-12-12",
+  "sources": 1,
+  "prev": null
+ },
+ "https://github.com/golang/go/issues/83553": {
+  "first": "2026-12-12",
+  "last": "2026-12-12",
+  "sources": 1,
+  "prev": null
+ },
+ "https://github.com/golang/go/issues/74472": {
+  "first": "2026-12-12",
+  "last": "2026-12-12",
+  "sources": 1,
+  "prev": null
+ },
+ "https://miro.com/articles/engineering/how-miro-got-rid-of-angular-in-thirty-working-days": {
+  "first": "2026-12-12",
+  "last": "2026-12-12",
+  "sources": 2,
+  "prev": null
+ },
+ "https://videojs.org/blog/closing-external-pull-requests": {
+  "first": "2026-12-12",
+  "last": "2026-12-12",
+  "sources": 1,
+  "prev": null
+ },
+ "https://wcandillon.dev/articles/webgpu-for-two-computers": {
+  "first": "2026-12-12",
+  "last": "2026-12-12",
+  "sources": 2,
+  "prev": null
+ },
+ "https://overreacted.io/react-for-two-computers": {
+  "first": "2026-12-12",
+  "last": "2026-12-12",
+  "sources": 2,
+  "prev": null
+ },
+ "https://evanhahn.com/helmet-9": {
+  "first": "2026-12-12",
+  "last": "2026-12-12",
+  "sources": 1,
+  "prev": null
+ },
+ "https://tui-sdk.dev/": {
+  "first": "2026-12-12",
+  "last": "2026-12-12",
+  "sources": 1,
+  "prev": null
+ },
+ "https://github.com/rivet-dev/open-orange": {
+  "first": "2026-12-12",
+  "last": "2026-12-12",
+  "sources": 1,
+  "prev": null
+ },
+ "https://adventures.nodeland.dev/archive/why-i-cannot-fully-migrate-to-post-quantum": {
+  "first": "2026-12-12",
+  "last": "2026-12-12",
+  "sources": 1,
+  "prev": null
+ },
+ "https://exobench.ai/blog/jsonb-at-scale": {
+  "first": "2026-12-12",
+  "last": "2026-12-12",
+  "sources": 1,
+  "prev": null
+ },
+ "https://blog.projectnightcrawler.dev/posts/2026-12-10-yes-he-is-indeed-gone-and-it-is-difficult-to-process": {
+  "first": "2026-12-12",
+  "last": "2026-12-12",
+  "sources": 1,
+  "prev": null
+ },
+ "https://portablemarkdown.com/": {
+  "first": "2026-12-12",
+  "last": "2026-12-12",
+  "sources": 2,
+  "prev": null
+ },
+ "https://jank-lang.org/blog/2026-12-11-clojurenative": {
+  "first": "2026-12-12",
+  "last": "2026-12-12",
+  "sources": 2,
+  "prev": null
+ },
+ "https://github.com/jart/cosmopolitan/releases/tag/5.0.0": {
+  "first": "2026-12-12",
+  "last": "2026-12-12",
+  "sources": 1,
+  "prev": null
+ },
+ "https://infoq.com/news/2026/12/cpp-26-contracts-objections": {
+  "first": "2026-12-12",
+  "last": "2026-12-12",
+  "sources": 1,
+  "prev": null
+ },
+ "https://thecloudlet.github.io/technical/compiler/from-mlir-primitives-to-llvm-commit-access": {
+  "first": "2026-12-12",
+  "last": "2026-12-12",
+  "sources": 1,
+  "prev": null
+ },
+ "https://infoq.com/news/2026/12/canva-worker-backpressure": {
+  "first": "2026-12-12",
+  "last": "2026-12-12",
+  "sources": 1,
+  "prev": null
+ },
+ "https://eprint.iacr.org/2026/3187": {
+  "first": "2026-12-12",
+  "last": "2026-12-12",
+  "sources": 1,
+  "prev": null
+ },
+ "https://zellij.dev/news/rex-closed-source": {
+  "first": "2026-12-12",
+  "last": "2026-12-12",
+  "sources": 1,
+  "prev": null
+ },
+ "https://developers.cloudflare.com/changelog/post/2026-12-08-general-availability": {
+  "first": "2026-12-12",
+  "last": "2026-12-12",
+  "sources": 2,
+  "prev": null
+ },
+ "https://github.com/react/react-native-web": {
+  "first": "2026-12-12",
+  "last": "2026-12-12",
+  "sources": 1,
+  "prev": null
+ },
+ "https://fin.ai/blog/building-the-react-future-inside-the-ember-app": {
+  "first": "2026-12-12",
+  "last": "2026-12-12",
+  "sources": 1,
+  "prev": null
+ },
+ "https://nextjs.org/blog/how-nextjs-makes-your-apps-safer-faster-and-better-with-every-release": {
+  "first": "2026-12-12",
+  "last": "2026-12-12",
+  "sources": 1,
+  "prev": null
+ },
+ "https://github.com/react/react/pull/38688": {
+  "first": "2026-12-12",
+  "last": "2026-12-12",
+  "sources": 1,
+  "prev": null
+ },
+ "https://inko-lang.org/news/inko-0-22-0-released": {
+  "first": "2026-12-12",
+  "last": "2026-12-12",
+  "sources": 1,
+  "prev": null
+ },
+ "https://ruby-lang.org/en/news/2026/12/08/ruby-4-1-0-preview2-released": {
+  "first": "2026-12-12",
+  "last": "2026-12-12",
+  "sources": 1,
+  "prev": null
+ },
+ "https://blog.rubygems.org/2026/12/09/4.1.2-released.html": {
+  "first": "2026-12-12",
+  "last": "2026-12-12",
+  "sources": 1,
+  "prev": null
+ },
+ "https://shopify.engineering/rust": {
+  "first": "2026-12-12",
+  "last": "2026-12-12",
+  "sources": 1,
+  "prev": null
+ },
+ "https://mikeperham.com/2026/12/03/2027-gem-fellowship-applications-are-open": {
+  "first": "2026-12-12",
+  "last": "2026-12-12",
+  "sources": 1,
+  "prev": null
+ },
+ "https://cryptography-letter.ai/": {
+  "first": "2026-12-12",
+  "last": "2026-12-12",
+  "sources": 2,
+  "prev": null
+ },
+ "https://twitter.com/GergelyOrosz/status/2131369752366821563": {
+  "first": "2026-12-12",
+  "last": "2026-12-12",
+  "sources": 1,
+  "prev": null
+ },
+ "https://da.vidbuchanan.co.uk/blog/sony-backdoor.html": {
+  "first": "2026-12-12",
+  "last": "2026-12-12",
   "sources": 1,
   "prev": null
  }
