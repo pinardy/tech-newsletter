@@ -1,63 +1,63 @@
 {
  "javascriptweekly": {
-  "last_polled": "2026-12-22T23:44:42+00:00",
+  "last_polled": "2026-12-24T07:13:19+00:00",
   "etag": null,
   "last_modified": null
  },
  "nodeweekly": {
-  "last_polled": "2026-12-22T23:44:42+00:00",
+  "last_polled": "2026-12-24T07:13:19+00:00",
   "etag": null,
   "last_modified": null
  },
  "reactstatus": {
-  "last_polled": "2026-12-22T23:44:42+00:00",
+  "last_polled": "2026-12-24T07:13:19+00:00",
   "etag": null,
   "last_modified": null
  },
  "frontendfocus": {
-  "last_polled": "2026-12-22T23:44:42+00:00",
+  "last_polled": "2026-12-24T07:13:19+00:00",
   "etag": null,
   "last_modified": null
  },
  "golangweekly": {
-  "last_polled": "2026-12-22T23:44:42+00:00",
+  "last_polled": "2026-12-24T07:13:19+00:00",
   "etag": null,
   "last_modified": null
  },
  "postgresweekly": {
-  "last_polled": "2026-12-22T23:44:42+00:00",
+  "last_polled": "2026-12-24T07:13:19+00:00",
   "etag": null,
   "last_modified": null
  },
  "dbweekly": {
-  "last_polled": "2026-12-22T23:44:42+00:00",
+  "last_polled": "2026-12-24T07:13:19+00:00",
   "etag": null,
   "last_modified": null
  },
  "rubyweekly": {
-  "last_polled": "2026-12-22T23:44:42+00:00",
+  "last_polled": "2026-12-24T07:13:19+00:00",
   "etag": null,
   "last_modified": null
  },
  "sreweekly": {
-  "last_polled": "2026-12-22T23:44:42+00:00",
+  "last_polled": "2026-12-24T07:13:19+00:00",
   "etag": "\"526ff0ee8c5f3515b27ec43a9679b2c8-gzip\"",
   "last_modified": "Mon, 21 Dec 2026 04:32:26 GMT"
  },
  "importai": {
-  "last_polled": "2026-12-22T23:44:42+00:00",
+  "last_polled": "2026-12-24T07:13:19+00:00",
   "etag": "W/\"8f8267fd70fb8c119b14f4c6ea8c0851\"",
   "last_modified": "Mon, 07 Dec 2026 14:02:45 GMT"
  },
  "hackernews": {
-  "last_polled": "2026-12-23T23:40:55+00:00",
+  "last_polled": "2026-12-24T07:13:19+00:00",
   "etag": null,
   "last_modified": null
  },
  "lobsters": {
-  "last_polled": "2026-12-23T23:40:55+00:00",
-  "etag": "\"dnsicpm5r56w-kbe-gzip\"",
-  "last_modified": "Wed, 23 Dec 2026 23:40:48 GMT"
+  "last_polled": "2026-12-24T07:13:19+00:00",
+  "etag": "\"dnsrz064d8iq-jyr-gzip\"",
+  "last_modified": "Thu, 24 Dec 2026 07:13:05 GMT"
  },
  "rprogramming": {
   "last_polled": "2026-11-06T07:49:19+00:00",
@@ -65,9 +65,9 @@
   "last_modified": null
  },
  "infoq": {
-  "last_polled": "2026-12-23T23:40:55+00:00",
-  "etag": "\"1798063560759\"",
-  "last_modified": "Wed, 23 Dec 2026 22:06:00 GMT"
+  "last_polled": "2026-12-24T07:13:19+00:00",
+  "etag": "\"1798088902823\"",
+  "last_modified": "Thu, 24 Dec 2026 05:08:22 GMT"
  },
  "changelog": {
   "last_polled": "2026-12-23T19:30:02+00:00",
@@ -75,63 +75,63 @@
   "last_modified": "Fri, 18 Dec 2026 20:03:07 GMT"
  },
  "cloudflare": {
-  "last_polled": "2026-12-22T23:44:42+00:00",
+  "last_polled": "2026-12-24T07:13:19+00:00",
   "etag": null,
   "last_modified": null
  },
  "netflix": {
-  "last_polled": "2026-12-22T23:44:42+00:00",
+  "last_polled": "2026-12-24T07:13:19+00:00",
   "etag": null,
   "last_modified": null
  },
  "stripe": {
-  "last_polled": "2026-12-22T23:44:42+00:00",
+  "last_polled": "2026-12-24T07:13:19+00:00",
   "etag": null,
   "last_modified": null
  },
  "grab": {
-  "last_polled": "2026-12-22T23:44:42+00:00",
-  "etag": "W/\"6b234915-33300\"",
-  "last_modified": "Thu, 17 Dec 2026 02:29:41 GMT"
+  "last_polled": "2026-12-24T07:13:19+00:00",
+  "etag": "W/\"6b2c8987-36d21\"",
+  "last_modified": "Thu, 24 Dec 2026 02:55:03 GMT"
  },
  "githubblog": {
-  "last_polled": "2026-12-22T23:44:42+00:00",
+  "last_polled": "2026-12-24T07:13:19+00:00",
   "etag": null,
   "last_modified": null
  },
  "goblog": {
-  "last_polled": "2026-12-22T23:44:42+00:00",
+  "last_polled": "2026-12-24T07:13:19+00:00",
   "etag": null,
   "last_modified": null
  },
  "rustblog": {
-  "last_polled": "2026-12-22T23:44:42+00:00",
+  "last_polled": "2026-12-24T07:13:19+00:00",
   "etag": "W/\"6b29284b-26c33\"",
   "last_modified": "Mon, 21 Dec 2026 13:23:23 GMT"
  },
  "springblog": {
-  "last_polled": "2026-12-22T23:44:42+00:00",
-  "etag": "\"6905ff8913e3a670ec0ea7f4bbcc79e7\"",
+  "last_polled": "2026-12-24T07:13:19+00:00",
+  "etag": "\"15d7fa2144dc98ff840322456745f772\"",
   "last_modified": null
  },
  "kubernetesblog": {
-  "last_polled": "2026-12-22T23:44:42+00:00",
-  "etag": "W/\"41e2fb353a1f728c1c3f4fbbd94993e3-ssl\"",
+  "last_polled": "2026-12-24T07:13:19+00:00",
+  "etag": "W/\"cd3059ca6062b56df2dfac295e3f8ad3-ssl\"",
   "last_modified": null
  },
  "hashicorp": {
-  "last_polled": "2026-12-22T23:44:42+00:00",
-  "etag": "W/\"c3cf441fd54783aca92a2599cc5ebdbe\"",
-  "last_modified": "Fri, 18 Dec 2026 15:13:06 GMT"
+  "last_polled": "2026-12-24T07:13:19+00:00",
+  "etag": "W/\"b8e67edea5d7aa91d9936d92763cf26f\"",
+  "last_modified": "Wed, 23 Dec 2026 16:17:30 GMT"
  },
  "springbootreleases": {
-  "last_polled": "2026-12-22T23:44:42+00:00",
+  "last_polled": "2026-12-24T07:13:19+00:00",
   "etag": "W/\"b4e12d531dc21c322bbc2634a775031e\"",
   "last_modified": null
  },
  "aws": {
-  "last_polled": "2026-12-23T23:40:55+00:00",
+  "last_polled": "2026-12-24T07:13:19+00:00",
   "etag": null,
-  "last_modified": "Wed, 23 Dec 2026 23:03:02 GMT"
+  "last_modified": "Thu, 24 Dec 2026 07:03:02 GMT"
  }
 }
