@@ -4778,5 +4778,22 @@
  "https://alexwlchan.net/2026/static-git/": null,
  "https://overengineer.dev/blog/2026/12/26/static-site-hosting/": "Random thoughts, articles and projects by a chronic overengineer.",
  "https://code.jsoftware.com/wiki/Essays/Handwritten_Digit_Recognition": null,
- "https://c3-lang.org/blog/c3_0_8_7_a_big_heap_of_cleanup/": null
+ "https://c3-lang.org/blog/c3_0_8_7_a_big_heap_of_cleanup/": null,
+ "https://www.nippon.com/en/articles/-/58275": "Amid great strides in artificial intelligence, the Japanese dictionary publisher Sanseidō chose gyurareru as its word of the year, which is a verb describing being bested or overtaken by AI.",
+ "https://news.ycombinator.com/item?id=51063812": null,
+ "https://txt.ltdk.xyz/rusts-llm-policy-doesnt-work/": null,
+ "https://simonwillison.net/2026/Dec/21/claude-5-6/": "Anthropic released two new models today, presumably their last releases before Christmas. Claude Sonnet 5.6 and Claude Opus 5.6 are priced the same as their predecessors but appear to be …",
+ "https://kevinnbass.github.io/anthropic-network-money-congress/": null,
+ "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html": "Anthropic has also been closely associated with the AI safety movement since its founding.",
+ "https://twitter.com/hanoverr56/status/2134663585133412667": null,
+ "https://spring.io/blog/2026/12/25/a-bootiful-podcast-randy-shoup": "Level up your Java code and explore what Spring can do for you.",
+ "https://eprint.iacr.org/2026/3595": null,
+ "https://asahilinux.org/2026/12/progress-report-7-4/": null,
+ "https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/": "Presenting a novel algorithm that allows filling of arbitrary shapes with interlocking, procedurally generated floral patterns, with application in typography.",
+ "https://jbkempf.com/blog/2026/dav1d-1.6.0/": "dav1d 1.6.0 'Concorde' opens a new series: a mostly lock-free task scheduler, leaner frame threading, less memory, faster film grain, and a long list of fixes.",
+ "https://ukpirateradio.co.uk/": "Search 1,452 British pirate radio stations, explore the map and follow listening guides from the offshore ships to jungle, garage and grime.",
+ "https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root": "spiceterm 3.4.3 fixes a Proxmox VE console flaw that lets a user with access to one container run commands as root on the host. See what we reproduced, what the fix changes, and how to find, patch and hunt for it.",
+ "https://shkspr.mobi/blog/2026/12/goodbye-world-a-funeral-for-coding/": null,
+ "https://rmpr.xyz/Adventures-in-hipsterland-trying-out-JJ/": null,
+ "https://lucumr.pocoo.org/2026/12/27/endings-and-beginnings/": "On endings, beginnings, and bringing friends along."
 }
