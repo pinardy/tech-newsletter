@@ -50,14 +50,14 @@
   "last_modified": "Mon, 07 Dec 2026 14:02:45 GMT"
  },
  "hackernews": {
-  "last_polled": "2026-12-27T22:48:59+00:00",
+  "last_polled": "2026-12-28T07:54:15+00:00",
   "etag": null,
   "last_modified": null
  },
  "lobsters": {
-  "last_polled": "2026-12-27T22:48:59+00:00",
-  "etag": "\"dnvvr5i8on3f-cds-gzip\"",
-  "last_modified": "Sun, 27 Dec 2026 22:48:54 GMT"
+  "last_polled": "2026-12-28T07:54:15+00:00",
+  "etag": "\"dnw7bmh1ibyv-ces-gzip\"",
+  "last_modified": "Mon, 28 Dec 2026 07:52:51 GMT"
  },
  "rprogramming": {
   "last_polled": "2026-11-06T07:49:19+00:00",
@@ -65,12 +65,12 @@
   "last_modified": null
  },
  "infoq": {
-  "last_polled": "2026-12-27T22:48:59+00:00",
-  "etag": "\"1798398681082\"",
-  "last_modified": "Sun, 27 Dec 2026 19:11:21 GMT"
+  "last_polled": "2026-12-28T07:54:15+00:00",
+  "etag": "\"1798444426924\"",
+  "last_modified": "Mon, 28 Dec 2026 07:53:46 GMT"
  },
  "changelog": {
-  "last_polled": "2026-12-27T19:16:56+00:00",
+  "last_polled": "2026-12-28T07:54:15+00:00",
   "etag": "W/\"746664a1761cf250c7472c3f684b97c0\"",
   "last_modified": "Fri, 18 Dec 2026 20:03:07 GMT"
  },
@@ -130,8 +130,8 @@
   "last_modified": null
  },
  "aws": {
-  "last_polled": "2026-12-27T22:48:59+00:00",
+  "last_polled": "2026-12-28T07:54:15+00:00",
   "etag": null,
-  "last_modified": "Sun, 27 Dec 2026 22:03:02 GMT"
+  "last_modified": "Mon, 28 Dec 2026 07:03:02 GMT"
  }
 }
