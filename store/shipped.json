@@ -71,89 +71,11 @@
   "sources": 2,
   "prev": 1
  },
- "https://jack-clark.net/2026/08/31/import-ai-471-why-hugging-face-worries-me-space-mining-five-eyes-on-ai": {
-  "first": "2026-09-01",
-  "last": "2026-09-01",
-  "sources": 1,
-  "prev": null
- },
- "https://lobste.rs/s/qn7jtv/i_attended_conference_recently_ai_use_by": {
-  "first": "2026-09-01",
-  "last": "2026-09-01",
-  "sources": 1,
-  "prev": null
- },
- "https://infoq.com/news/2026/09/hcp-terraform-ai-driven-coltrol": {
-  "first": "2026-09-01",
-  "last": "2026-09-01",
-  "sources": 1,
-  "prev": null
- },
- "https://aws.amazon.com/about-aws/whats-new/2026/08/documentdb-major-version-upgrade-8-0": {
-  "first": "2026-09-01",
-  "last": "2026-09-01",
-  "sources": 1,
-  "prev": null
- },
- "https://aws.amazon.com/about-aws/whats-new/2026/08/amazon-redshift-supports-idc-evr": {
-  "first": "2026-09-01",
-  "last": "2026-09-01",
-  "sources": 1,
-  "prev": null
- },
- "https://aws.amazon.com/about-aws/whats-new/2026/08/amazon-timestream-influxdb-regions": {
-  "first": "2026-09-01",
-  "last": "2026-09-01",
-  "sources": 1,
-  "prev": null
- },
- "https://aws.amazon.com/about-aws/whats-new/2026/08/amazon-cloudwatch-alarms-warmup-period": {
-  "first": "2026-09-01",
-  "last": "2026-09-01",
-  "sources": 1,
-  "prev": null
- },
- "https://aws.amazon.com/about-aws/whats-new/2026/08/aws-agent-registry-agents-mcp-servers-quick": {
-  "first": "2026-09-01",
-  "last": "2026-09-01",
-  "sources": 1,
-  "prev": null
- },
- "https://aws.amazon.com/about-aws/whats-new/2026/08/partner-revenue-measurement-user-agent-expansion": {
-  "first": "2026-09-01",
-  "last": "2026-09-01",
-  "sources": 1,
-  "prev": null
- },
- "https://kubernetes.io/blog/2026/08/31/kubernetes-v1-37-storage-version-migration-ga": {
-  "first": "2026-09-01",
-  "last": "2026-09-01",
-  "sources": 1,
-  "prev": null
- },
- "https://flyingbarron.com/2026/04/voyager-and-art-of-graceful-degradation.html": {
-  "first": "2026-09-01",
-  "last": "2026-09-01",
-  "sources": 1,
-  "prev": null
- },
  "https://webiterate.dev/google-removed-extensions-ublock-origin-108": {
   "first": "2026-09-01",
   "last": "2026-09-02",
   "sources": 3,
   "prev": 1
- },
- "https://reddit.com/r/programming/comments/1w3j5hj/nodejs_sandboxes_powered_by_quickjs_and": {
-  "first": "2026-09-01",
-  "last": "2026-09-01",
-  "sources": 1,
-  "prev": null
- },
- "https://youtube.com/watch?v=3YtygAx_C6A": {
-  "first": "2026-09-01",
-  "last": "2026-09-01",
-  "sources": 2,
-  "prev": null
  },
  "https://css-tricks.com/css-random-function-polyfill": {
   "first": "2026-09-01",
@@ -161,125 +83,11 @@
   "sources": 2,
   "prev": 1
  },
- "https://jasonsantamaria.com/blog/css-is-still-awesome": {
-  "first": "2026-09-01",
-  "last": "2026-09-01",
-  "sources": 1,
-  "prev": null
- },
- "https://osa1.net/posts/2026-08-29-coherence-and-orphans.html": {
-  "first": "2026-09-01",
-  "last": "2026-09-01",
-  "sources": 1,
-  "prev": null
- },
- "https://docs.robotframework.org/docs/getting_started/how_to_write_rf": {
-  "first": "2026-09-01",
-  "last": "2026-09-01",
-  "sources": 1,
-  "prev": null
- },
  "https://dbushell.com/2026/09/01/text-editor": {
   "first": "2026-09-01",
   "last": "2026-09-02",
   "sources": 2,
   "prev": 1
- },
- "https://fastpotify.rocks/": {
-  "first": "2026-09-01",
-  "last": "2026-09-01",
-  "sources": 1,
-  "prev": null
- },
- "https://darlinghq.org/": {
-  "first": "2026-09-01",
-  "last": "2026-09-01",
-  "sources": 1,
-  "prev": null
- },
- "https://blogs.kde.org/2026/08/31/this-month-in-kde-linux-august-2026": {
-  "first": "2026-09-01",
-  "last": "2026-09-01",
-  "sources": 1,
-  "prev": null
- },
- "https://playaphone.com/": {
-  "first": "2026-09-01",
-  "last": "2026-09-01",
-  "sources": 1,
-  "prev": null
- },
- "https://github.com/ankidroid/Anki-Android/issues/21656": {
-  "first": "2026-09-01",
-  "last": "2026-09-01",
-  "sources": 1,
-  "prev": null
- },
- "https://datacolada.org/138": {
-  "first": "2026-09-01",
-  "last": "2026-09-01",
-  "sources": 1,
-  "prev": null
- },
- "https://computerhistory.org/collections/catalog/300000188": {
-  "first": "2026-09-01",
-  "last": "2026-09-01",
-  "sources": 1,
-  "prev": null
- },
- "https://reddit.com/r/programming/comments/1w49u1u/what_i_find_interesting_about_this_video_is_that": {
-  "first": "2026-09-01",
-  "last": "2026-09-01",
-  "sources": 1,
-  "prev": null
- },
- "https://codex-tool-reference.simonw.chatgpt.site/": {
-  "first": "2026-09-01",
-  "last": "2026-09-01",
-  "sources": 1,
-  "prev": null
- },
- "https://discourse.haskell.org/t/v0-1-0-0-of-ghcup-gtk-released/14631": {
-  "first": "2026-09-01",
-  "last": "2026-09-01",
-  "sources": 1,
-  "prev": null
- },
- "https://sfruby.com/": {
-  "first": "2026-09-01",
-  "last": "2026-09-01",
-  "sources": 1,
-  "prev": null
- },
- "https://evilmartians.com/chronicles/why-engineers-should-come-to-the-sf-ruby-startup-conference-in-2026": {
-  "first": "2026-09-01",
-  "last": "2026-09-01",
-  "sources": 1,
-  "prev": null
- },
- "https://blog.rust-lang.org/2026/09/01/Rustup-1.29.1": {
-  "first": "2026-09-01",
-  "last": "2026-09-01",
-  "sources": 1,
-  "prev": null
- },
- "https://spirali.github.io/blog/cargo-scheduler": {
-  "first": "2026-09-01",
-  "last": "2026-09-01",
-  "sources": 1,
-  "prev": null
- },
- "https://reddit.com/r/programming/comments/1w45ety/rui_ueyama_we_are_rewriting_the_mold_linker_in": {
-  "first": "2026-09-01",
-  "last": "2026-09-01",
-  "sources": 1,
-  "prev": null
- },
- "https://reddit.com/r/programming/comments/1w3gj0n/a_selfbaked_async_ffi_framework_for_rust_c_interop": {
-  "first": "2026-09-01",
-  "last": "2026-09-01",
-  "sources": 1,
-  "prev": null
  },
  "https://anthropic.com/claude-fable-and-mythos-5-1": {
   "first": "2026-09-02",
@@ -34520,6 +34328,216 @@
  "https://pentester.ca/blog/troomi": {
   "first": "2026-12-30",
   "last": "2026-12-30",
+  "sources": 1,
+  "prev": null
+ },
+ "https://github.com/kevinnbass/anthropic-political-money-and-network/tree/main/figures/every_new_house_democrat_and_anthropic": {
+  "first": "2026-12-31",
+  "last": "2026-12-31",
+  "sources": 1,
+  "prev": null
+ },
+ "https://github.com/DavidBellamy/claude-sift-beacon-evidence": {
+  "first": "2026-12-31",
+  "last": "2026-12-31",
+  "sources": 1,
+  "prev": null
+ },
+ "https://infoq.com/news/2026/12/nuxt-4-7-mcp": {
+  "first": "2026-12-31",
+  "last": "2026-12-31",
+  "sources": 1,
+  "prev": null
+ },
+ "https://247wallst.com/investing/2026/12/30/openai-lost-more-money-in-3-months-than-anthropic-has-in-its-entire-history-and-it-still-wants-to-go-public": {
+  "first": "2026-12-31",
+  "last": "2026-12-31",
+  "sources": 1,
+  "prev": null
+ },
+ "https://wwws.nightwatchcybersecurity.com/2026/12/31/good-enough-local-inference-on-mac": {
+  "first": "2026-12-31",
+  "last": "2026-12-31",
+  "sources": 1,
+  "prev": null
+ },
+ "https://tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite": {
+  "first": "2026-12-31",
+  "last": "2026-12-31",
+  "sources": 1,
+  "prev": null
+ },
+ "https://reclaimthenet.org/california-outlaws-ai-tools-without-image-tagging": {
+  "first": "2026-12-31",
+  "last": "2026-12-31",
+  "sources": 1,
+  "prev": null
+ },
+ "https://infoq.com/news/2026/12/google-harbor-atif-v20": {
+  "first": "2026-12-31",
+  "last": "2026-12-31",
+  "sources": 1,
+  "prev": null
+ },
+ "https://infoq.com/news/2026/12/testmu-ai-embody": {
+  "first": "2026-12-31",
+  "last": "2026-12-31",
+  "sources": 1,
+  "prev": null
+ },
+ "https://youtube.com/watch?v=ec9bL6xDotI": {
+  "first": "2026-12-31",
+  "last": "2026-12-31",
+  "sources": 1,
+  "prev": null
+ },
+ "https://infoq.com/articles/performance-testing-platform-self-service": {
+  "first": "2026-12-31",
+  "last": "2026-12-31",
+  "sources": 1,
+  "prev": null
+ },
+ "https://alexalejandre.com/interviews/doug-moen": {
+  "first": "2026-12-31",
+  "last": "2026-12-31",
+  "sources": 1,
+  "prev": null
+ },
+ "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-proficiency-0-to-10": {
+  "first": "2026-12-31",
+  "last": "2026-12-31",
+  "sources": 1,
+  "prev": null
+ },
+ "https://infoq.com/news/2026/12/mooncrack-credential-stealing": {
+  "first": "2026-12-31",
+  "last": "2026-12-31",
+  "sources": 1,
+  "prev": null
+ },
+ "https://infoq.com/news/2026/12/dbtrail-postgresql-analytics": {
+  "first": "2026-12-31",
+  "last": "2026-12-31",
+  "sources": 1,
+  "prev": null
+ },
+ "https://infoq.com/news/2026/12/agoda-rsql-filter-state": {
+  "first": "2026-12-31",
+  "last": "2026-12-31",
+  "sources": 1,
+  "prev": null
+ },
+ "https://kubernetes.io/blog/2026/12/29/kubernetes-v1-38-api-server-write-throughput": {
+  "first": "2026-12-31",
+  "last": "2026-12-31",
+  "sources": 1,
+  "prev": null
+ },
+ "https://surfingcomplexity.blog/2026/12/27/honeycomb-incident-nov-25-2026": {
+  "first": "2026-12-31",
+  "last": "2026-12-31",
+  "sources": 1,
+  "prev": null
+ },
+ "https://blog.github.com/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026": {
+  "first": "2026-12-31",
+  "last": "2026-12-31",
+  "sources": 1,
+  "prev": null
+ },
+ "https://f-droid.org/packages/org.chromium.chrome.fdroid": {
+  "first": "2026-12-31",
+  "last": "2026-12-31",
+  "sources": 1,
+  "prev": null
+ },
+ "https://arxiv.org/abs/2612.42643": {
+  "first": "2026-12-31",
+  "last": "2026-12-31",
+  "sources": 1,
+  "prev": null
+ },
+ "https://roblillack.net/write-html-email": {
+  "first": "2026-12-31",
+  "last": "2026-12-31",
+  "sources": 1,
+  "prev": null
+ },
+ "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass": {
+  "first": "2026-12-31",
+  "last": "2026-12-31",
+  "sources": 2,
+  "prev": null
+ },
+ "https://csrc.nist.gov/projects/crypto-transitions": {
+  "first": "2026-12-31",
+  "last": "2026-12-31",
+  "sources": 2,
+  "prev": null
+ },
+ "https://fedia.io/m/fediverse@lemmy.world/t/4716636": {
+  "first": "2026-12-31",
+  "last": "2026-12-31",
+  "sources": 2,
+  "prev": null
+ },
+ "https://awfulaitools.com/blog": {
+  "first": "2026-12-31",
+  "last": "2026-12-31",
+  "sources": 1,
+  "prev": null
+ },
+ "https://finance.yahoo.com/markets/article/us-enacts-first-law-regulating-prediction-market-bets-banning-contracts-tied-to-war-terrorism-203922227.html": {
+  "first": "2026-12-31",
+  "last": "2026-12-31",
+  "sources": 1,
+  "prev": null
+ },
+ "https://news.ycombinator.com/item?id=51131916": {
+  "first": "2026-12-31",
+  "last": "2026-12-31",
+  "sources": 1,
+  "prev": null
+ },
+ "https://infoq.com/news/2026/12/paypal-multi-agent-workflow": {
+  "first": "2026-12-31",
+  "last": "2026-12-31",
+  "sources": 1,
+  "prev": null
+ },
+ "https://zyghost.com/articles/expert-witness.html": {
+  "first": "2026-12-31",
+  "last": "2026-12-31",
+  "sources": 1,
+  "prev": null
+ },
+ "https://orlp.net/blog/anchorsort": {
+  "first": "2026-12-31",
+  "last": "2026-12-31",
+  "sources": 1,
+  "prev": null
+ },
+ "https://infoq.com/news/2026/12/AI-work-software-engineer": {
+  "first": "2026-12-31",
+  "last": "2026-12-31",
+  "sources": 1,
+  "prev": null
+ },
+ "https://bernsteinbear.com/blog/tiny-proof": {
+  "first": "2026-12-31",
+  "last": "2026-12-31",
+  "sources": 1,
+  "prev": null
+ },
+ "https://nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4687735/usg-follow-up-joint-statement-on-post-quantum-cryptography": {
+  "first": "2026-12-31",
+  "last": "2026-12-31",
+  "sources": 1,
+  "prev": null
+ },
+ "https://metzdowd.com/pipermail/cryptography/2026-December/039869.html": {
+  "first": "2026-12-31",
+  "last": "2026-12-31",
   "sources": 1,
   "prev": null
  }
